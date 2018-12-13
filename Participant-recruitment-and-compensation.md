@@ -11,6 +11,8 @@ Recruitment has been much improved by (a) switching to a more reliable video rec
 * Facebook page - occasional posts
    * Posting to AcademicMamas w/ babies born 2017 page (and tagging specific moms with kids in age range) has had the most success (but still very small-scale - a total of maybe 10 kids)
    * Occasional attempts at ‘boosting’ posts advertising studies (most recently, ~6000 views from new parents) has never yielded participants for unpaid studies
+   * For now beta-testing labs may advertise via the Lookit page - we send an invite to be an editor, you may need to double check at https://www.facebook.com/pages/?category=invites to find it. There are known problems about the invites being hard to find: https://www.facebook.com/business/help/community/question/?id=1249301125083191
+
 * Twitter (Kim, Molly) - occasional posts
    * Engagement w/ participant video on Twitter, but NO participants from this route
 
