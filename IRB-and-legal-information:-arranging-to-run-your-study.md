@@ -1,0 +1,45 @@
+# How it works
+
+## Step 1: user agreement
+
+In order to use Lookit for data collection, researchers must first sign an [institutional agreement](research-resources/Legal/Lookit Institutional Agreement.pdf) with MIT that lays out each institution's rights and responsibilities. This may require review by a legal or contracts office or an office of sponsored programs depending on the institution. 
+
+The agreement itself is short and closely based on Databrary's agreement (with permission); the meat is in the [Terms of use](https://lookit.mit.edu/termsofuse/) you are agreeing to. Researchers should actually read this carefully as we do impose standards that may in some cases be more stringent than your own IRB's (e.g., with respect to what to flag as deception) and there are several ethical/privacy issues that you may not have encountered without collecting video online. 
+
+If you are planning a Lookit study, getting the user agreement signed should be your first step because it takes a highly variable amount of time (record so far is three weeks, but budgeting six months is reasonable). It does not require any customization on your part - you just need to send it off to someone at your institution who's authorized to sign on behalf of the institution or who can figure out who is. You do NOT need to have an IRB in progress or approved first; in fact, we'd recommend waiting on that.
+
+## Step 2: Ethics approval
+
+A researcher using Lookit applies to their own institution's IRB for approval. Except for our involvement in a small set of initial studies, MIT is not considered to be engaged in human subjects research by running Lookit. 
+
+You can find resources for writing your IRB protocol in this repo under [Legal](https://github.com/lookit/research-resources/tree/master/Legal). Examples of approved protocols from other institutions are available upon request.
+
+# Privacy policy
+
+Both researchers and participants are covered by the [privacy policy](https://lookit.mit.edu/privacy/).
+
+# Current status of institutional agreements
+
+* American University - signed
+* Stanford - signed
+* Yeshiva - signed
+* MIT
+   * Just have PI sign and give OGC a copy; OGC does not need to countersign since agreement would be with itself.
+* Toronto
+   * July 9th: Contacted the Director of Human Research Ethics (signatory)
+   * July 21: Director contacted the Innovations & Partnerships office to run some potential issues by them before signing, primarily she was concerned with regulations if Canadian identifiable data would be stored in the US, or US data crossing the border, etc. 
+   * July 23: Assigned a case number at the Innovations & Partnerships office
+   * Aug 13: follow up with Innovations & Partnerships office. After conversation & further information, both the contact person there and the director seemed comfortable to sign the agreement - after adding to REB.
+* Goldsmiths/London
+   * Needed MIT to sign a GDPR agreement before they could agree; MIT is okay with substance but does not agree to application of English law, currently held up at MIT OGC
+* BC
+   * Data security team reviewed agreement in some detail, did not request changes
+* UCSD
+   * Pending edits to allow EU participants
+
+
+
+
+
+
+      
