@@ -12,6 +12,7 @@
 * [Video data from test studies](https://osf.io/mbcu2/) (email Kim for access)
 * [Photos and video that can be used for publicity](https://drive.google.com/drive/folders/0B3TF9B9t1AZnYnBSdXk3aXpJQ1E)
 * [OLD] [Ideas for fun studies](https://docs.google.com/spreadsheets/d/1FFTkCM782YvDn3AobO6SkhY5nZuggVlRaxKRUE9R40M/edit?usp=sharing)
+* [Chapter 5 of Kim's thesis](research-resources/Documents/Thesis_Ch5_KS.pdf) which lays out functionality as of Fall 2017
 * [Recruitment materials (flyers, brochures, etc.)](research-resources/tree/master/Recruitment)
 
 ## Software development - resources
