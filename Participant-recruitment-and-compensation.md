@@ -1,4 +1,7 @@
 # Current efforts & past results
+
+Recruitment has been much improved by (a) switching to a more reliable video recorder (WebRTC instead of Flash based) and (b) paying people for participation. Now we’re at at least several kids a day for the broad-age-range preschoolers studies, with some minimal FB advertising. We’re not redirecting too much time to recruitment yet because we expect to be adding features that will help substantially with parent engagement, so the same time spent on recruitment would be more valuable a bit later.
+
 * Substantial carryover effects to other studies (in different age range) when one group advertises a study! We're getting benefits of cooperation, really not seeing "competition" between Lookit studies at this point.
 * Paying participants makes a huge difference in ability to recruit, as well as diversity of participants. Separately, we believe it's ethical to pay families for their time & contribution. We currently aim for ~$15/hour for the expected duration of the study. Currently done by researchers manually sending gift cards post-study, plans for Lookit-wide point system. 
 * 7/2018: $30 FB ad by Stanford, indicating $4 gift card reimbursement. Yield 185 link clicks , ~30 registrations, 12 responses. So $2.5/recruit.
