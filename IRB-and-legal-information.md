@@ -2,7 +2,7 @@
 
 ## Step 1: user agreement
 
-In order to use Lookit for data collection, researchers must first sign an [institutional agreement](research-resources/Legal/Lookit Institutional Agreement.pdf) with MIT that lays out each institution's rights and responsibilities. This may require review by a legal or contracts office or an office of sponsored programs depending on the institution. 
+In order to use Lookit for data collection, researchers must first sign an [institutional agreement](research-resources/Legal/Lookit%20Institutional%20Agreement.pdf) with MIT that lays out each institution's rights and responsibilities. This may require review by a legal or contracts office or an office of sponsored programs depending on the institution. 
 
 The agreement itself is short and closely based on Databrary's agreement (with permission); the meat is in the [Terms of use](https://lookit.mit.edu/termsofuse/) you are agreeing to. Researchers should actually read this carefully as we do impose standards that may in some cases be more stringent than your own IRB's (e.g., with respect to what to flag as deception) and there are several ethical/privacy issues that you may not have encountered without collecting video online. 
 
