@@ -14,6 +14,7 @@ Current & committed studies:
 * Receptive vocabulary (??)
 * Baby laughter (Caspar Addyman)
 * Action planning in autism (Pawan Sinha)
+* Intermodal matching (Halie Olson, Rebecca Saxe)
 * Math games RCT (Liz Spelke / Esther Duflo)
 * Evaluating literacy interventions (Reach Every Reader, Harvard/MIT)
 
