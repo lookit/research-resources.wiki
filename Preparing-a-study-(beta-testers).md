@@ -32,6 +32,10 @@ You do not, however, need to specify at this point what the stimuli ARE or what 
 * age range for the study
 * any participant compensation
 
+# Step 2.5
+
+Please edit this wiki to improve the directions above :)
+
 # Step 3
 
    Once a mockup of your study is ready, you can fine-tune it on the Lookit staging server until it works just like you want it to. Log in at https://staging-lookit.cos.io/exp/ using a *staging OSF* account (you may need to create one; this is separate from a regular OSF account). For now, let Kim know when you've done that and she'll manually approve access. The  [docs](lookit.readthedocs.io) have the information you'll need about how to define your study.
