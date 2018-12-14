@@ -1,6 +1,6 @@
 # Current status
 
-We are not yet able to accept studies for hosting from interested labs, except a limited number of collaborations solicited in the service of current priorities (e.g., due to funding arrangements or recruitment potential). Our goal is to get the system up and running for everyone as soon as possible, which unfortunately means not dedicating too much time to helping run individual studies during software development.
+We are not yet able to accept studies for hosting from interested labs, except a limited number of collaborations solicited in the service of current priorities (e.g., due to funding arrangements or recruitment potential). Our goal is to get the system up and running for everyone as soon as possible, which unfortunately means not dedicating too much time to helping run individual studies during software development. See the [3-year-plan](https://docs.google.com/spreadsheets/d/1b2u4NE75IdbNBVRnh6wQgrZmXVPTNlKv-IazUOWUp5Q/edit?usp=sharing) for what the timeline looks like.
 
 Current & committed studies:
 * Longitudinal study of intuitive physics judgements & individual variation in preferential looking - currently collecting data. (Melissa Kline, Liz Spelke, Kim Scott)
