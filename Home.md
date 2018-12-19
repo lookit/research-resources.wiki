@@ -3,6 +3,7 @@ Welcome to the research-resources wiki for Lookit! Below is a collection of link
 ## I'm a researcher interested in using Lookit! What should I know / how do I stay in the loop?
 * Join the [Lookit-research email list](http://mailman.mit.edu/mailman/listinfo/lookit-research) for updates & discussion
 * Feel free to fill out the [survey](https://goo.gl/forms/cGpQNPHXSsZmc75W2) collecting info about what people would do with Lookit
+* If you want to get more involved, check out the [list of ways to help](https://github.com/lookit/research-resources/wiki/How-you-can-help) or get in touch!
 
 ## Resources about the Lookit platform:
 
