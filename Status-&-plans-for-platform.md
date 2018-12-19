@@ -122,6 +122,7 @@ Submitted/in progress:
 * [not funded] MITili, 6/18	
 * Spencer Fdn (LOI submitted)
 * MIT QI Bridge for automated gaze tracking
+* NSF grant for math game RCT, with Liz/Esther
 * DARPA MCS grant submission
 
 Leads/potential submissions/collaborations:
