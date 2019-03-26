@@ -6,6 +6,7 @@ Recruitment has been much improved by (a) switching to a more reliable video rec
 * Paying participants makes a huge difference in ability to recruit, as well as diversity of participants. Separately, we believe it's ethical to pay families for their time & contribution. We currently aim for ~$15/hour for the expected duration of the study. Currently done by researchers manually sending gift cards post-study, plans for Lookit-wide point system. 
 * 7/2018: $30 FB ad by Stanford, indicating $4 gift card reimbursement. Yield 185 link clicks , ~30 registrations, 12 responses. So $2.5/recruit.
 * Recruiting 7mos for unpaid study: Calling from NYU and Harvard databases to recruit 7mos - very low yield, although also only able to call a few families per day. Stanford helped w/ Facebook ad for a week; 0 yield. UCLA supported by talking with families in lab. Rianna tried reaching out directly to families with 7mos on Instagram - also very low yield despite these already being families comfortable with sharing photos of their 7mo online.
+* See https://docs.google.com/document/d/1l0NcZLKQYdHJgZ71Tk849jZWTII47MKg4Swa5QeemwA/edit?usp=sharing for recent logs
 
 # Existing avenues for online outreach:
 * Facebook page - occasional posts
