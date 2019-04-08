@@ -24,12 +24,11 @@ Welcome to the research-resources wiki for Lookit! Below is a collection of link
 ### Documentation: 
 
 * http://lookit.readthedocs.io/en/ - using Lookit, designing studies, local development, etc. If you want to contribute to documentation, it’s easy: the files just live in the lookit-docs repo; fork it and submit a PR.
-* http://lookit.github.io/exp-addons/ - using specific frames (automatically generated yuidoc docs, based on exp-addons repo)
+* http://lookit.github.io/ember-lookit-frameplayer/ - using specific frames (automatically generated yuidoc docs, based on exp-addons repo)
 * [OLD] [Lookit feature prioritization spreadsheet](https://docs.google.com/spreadsheets/d/1IXsfs8qStKV-vqH5fZaQwyaCxq9IVsamlGj3tEgGOJY/edit?usp=sharing) - now using Github issues + Codetree for planning.
 
 ### Codebase:
 
 * https://github.com/lookit/ember-lookit-frameplayer 
-* https://github.com/lookit/lookit-api 
-* https://github.com/lookit/exp-addons 
+* https://github.com/lookit/lookit-api
 * https://github.com/lookit/lookit-docs 
