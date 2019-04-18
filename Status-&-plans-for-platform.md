@@ -3,18 +3,21 @@
 We are not yet able to accept studies for hosting from interested labs, except a limited number of collaborations solicited in the service of current priorities (e.g., due to funding arrangements or recruitment potential). Our goal is to get the system up and running for everyone as soon as possible, which unfortunately means not dedicating too much time to helping run individual studies during software development. See the [3-year-plan](https://docs.google.com/spreadsheets/d/1b2u4NE75IdbNBVRnh6wQgrZmXVPTNlKv-IazUOWUp5Q/edit?usp=sharing) for what the timeline looks like.
 
 Current & committed studies:
-* Longitudinal study of intuitive physics judgements & individual variation in preferential looking - currently collecting data. (Melissa Kline, Liz Spelke, Kim Scott)
+
 * Shape perception- 7-month-olds’ sensitivity to angle changes in triangles, preferential looking - finished collecting data (Molly Dillon, Liz Spelke)
+* Judgments of politeness of utterances in preschoolers - verbal responses - finished collecting data (Erica Yoon, Mike Frank)
 * Ingroup/outgroup behavior expectations - preschoolers, verbal responses - collecting data (Lisa Chalik, Yarrow Dunham)
-* Judgments of politeness of utterances in preschoolers - verbal responses - collecting data (Erica Yoon, Mike Frank)
-* Impact of verbal labels on infant category formation - infants/toddlers, preferential looking (Bria Long, Mike Frank)
-* Approximate number system acuity in deaf & hard of hearing children (Stacee Stantos)
+* Longitudinal study of intuitive physics judgements & individual variation in preferential looking - currently collecting data. (Junyi Chu, Melissa Kline, Liz Spelke, Kim Scott)
+* Impact of verbal labels on infant category formation - infants/toddlers, preferential looking - collecting data (Bria Long, Mike Frank)
+* Baby laughter - collecting data (Caspar Addyman)
+* Intermodal matching - collecting data (Halie Olson, Rebecca Saxe)
+
 * Neonatal imitation of parent facial expression (Laurie Bayet)
+* Action planning in autism (Pawan Sinha)
+* Approximate number system acuity in deaf & hard of hearing children (Stacee Stantos)
+
 * Counting /  number knowledge (Dave Barner)
 * Receptive vocabulary (??)
-* Baby laughter (Caspar Addyman)
-* Action planning in autism (Pawan Sinha)
-* Intermodal matching (Halie Olson, Rebecca Saxe)
 * Math games RCT (Liz Spelke / Esther Duflo)
 * Evaluating literacy interventions (Reach Every Reader, Harvard/MIT)
 
@@ -32,11 +35,9 @@ Current & committed studies:
 
 5. [In progress] Coverage of standard developmental designs with well-documented general-purpose frames, and documentation about how to adapt example designs
 
-	Right now, setting up a new study on Lookit generally involves Kim implementing at least one custom frame; this is not a viable path for most researchers, and is far less efficient than deliberately designing frames to cover standard use cases from the start. Extensive documentation will likewise be more efficient than guiding labs individually. Documentation should cover not only the technical side of implementation, but design considerations given the non-interactive setup (e.g., word choice and tone for instructions; the importance of clear debriefing information; keeping parents apprised of progress through the study). See Github issues, particularly on exp-addons branch, for plans; if you're very curious we'll give you access to Codetree for more organized timeline details.
+	Right now, setting up a new study on Lookit generally involves Kim implementing at least one custom frame; this is not a viable path for most researchers, and is far less efficient than deliberately designing frames to cover standard use cases from the start. Extensive documentation will likewise be more efficient than guiding labs individually. Documentation should cover not only the technical side of implementation, but design considerations given the non-interactive setup (e.g., word choice and tone for instructions; the importance of clear debriefing information; keeping parents apprised of progress through the study). See Github issues, particularly on exp-addons branch, for plans.
 
-6. [In progress] Some additional functionality for the platform, primarily researcher-facing, to be conducted by a web development firm
-
-	See Github issues, particularly on lookit-api branch, for plans. We now have a full-time developer, Rico Rodriguez, who's hard at work making the platform more powerful and usable!
+6. [In progress] Some additional functionality for the platform, primarily researcher-facing. See Github issues, particularly on lookit-api branch, for plans. We now have a full-time developer, Rico Rodriguez, who's hard at work making the platform more powerful and usable!
 
 7. [In progress] Ability to contract for continued programming support and to hire at least 1-2 staff members besides me, with reasonable term contracts - i.e., funding.
 
