@@ -2,7 +2,7 @@ Researchers: do you want to join us in making Lookit happen? We’d be delighted
 
 The caveats, with apologies: 
 
-* We can’t give you much (concretely) in exchange. We don’t have extra funding, and as you can see from the planning info above, it would probably negate the helpfulness of the help on our end if we e.g. put your study up on Lookit early. We also don’t want to get into managing promises to give some people early/free/otherwise privileged access at this point. 
+* We can’t give you much (concretely) in exchange. We don’t have extra funding, and given that time is the limiting factor on progress here, it would probably negate the helpfulness of the help on our end if we e.g. put your study up on Lookit early. We also don’t want to get into managing promises to give some people early/free/otherwise privileged access at this point. 
 
 * Unfortunately, we can’t spend much time teaching or closely supervising volunteers’ contributions (e.g., getting you up to speed on technologies used in the codebase) if we want other stuff to move forward. More independent help is more helpful help :)
 
@@ -21,5 +21,3 @@ BUT: If you just want to see this happen (perhaps because you’d like to use it
 * **Funding:** Identify potential funding opportunities, or help write or edit grant proposals. (Or, if you have the opportunity to contribute funding directly, help us pay for software development...)
 
 * **Logistics:** Help make sure the institutional agreement works smoothly - and that you’re ready to use Lookit asap - by submitting the access agreement to your institution for signing now! Or research ways we could set up to accept payment. Think about what an appropriate pricing structure should look like for the platform to be self-sustaining. (Maybe someone in your lab is interested in entering the business world, and wants to do some market research! There’s training available through MIT.)
-
-* **Talk to me:** Moral support, feedback on strategy, evaluating options. While many researchers are supportive of this project, the team is small at the moment, so just being able to bounce ideas off of people who have some stake in it is helpful. (We may set up informal online meetings at some point.)
