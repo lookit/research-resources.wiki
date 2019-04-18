@@ -1,22 +1,23 @@
 # Current efforts & past results
 
-Recruitment has been much improved by (a) switching to a more reliable video recorder (WebRTC instead of Flash based) and (b) paying people for participation. Now we’re at at least several kids a day for the broad-age-range preschoolers studies, with some minimal FB advertising. We’re not redirecting too much time to recruitment yet because we expect to be adding features that will help substantially with parent engagement, so the same time spent on recruitment would be more valuable a bit later.
+Recruitment has been much improved by (a) switching to a more reliable video recorder and (b) paying people for participation. 
 
-* Substantial carryover effects to other studies (in different age range) when one group advertises a study! We're getting benefits of cooperation, really not seeing "competition" between Lookit studies at this point.
+We’re not dedicating much time to recruitment yet because we expect to be adding features that will help substantially with parent engagement, so the same time spent on recruitment would be more valuable a bit later.
+
+See https://docs.google.com/document/d/1l0NcZLKQYdHJgZ71Tk849jZWTII47MKg4Swa5QeemwA/edit?usp=sharing for recent logs of approaches and success.
+
+Here are some general observations:
+
+* Substantial carryover effects to other studies (in different age range) when one group advertises a study! We're getting benefits of cooperation, and really not seeing "competition" between Lookit studies at this point.
+
 * Paying participants makes a huge difference in ability to recruit, as well as diversity of participants. Separately, we believe it's ethical to pay families for their time & contribution. We currently aim for ~$15/hour for the expected duration of the study. Currently done by researchers manually sending gift cards post-study, plans for Lookit-wide point system. 
-* 7/2018: $30 FB ad by Stanford, indicating $4 gift card reimbursement. Yield 185 link clicks , ~30 registrations, 12 responses. So $2.5/recruit.
-* Recruiting 7mos for unpaid study: Calling from NYU and Harvard databases to recruit 7mos - very low yield, although also only able to call a few families per day. Stanford helped w/ Facebook ad for a week; 0 yield. UCLA supported by talking with families in lab. Rianna tried reaching out directly to families with 7mos on Instagram - also very low yield despite these already being families comfortable with sharing photos of their 7mo online.
-* See https://docs.google.com/document/d/1l0NcZLKQYdHJgZ71Tk849jZWTII47MKg4Swa5QeemwA/edit?usp=sharing for recent logs
 
 # Existing avenues for online outreach:
 * Facebook page - occasional posts
    * Posting to AcademicMamas w/ babies born 2017 page (and tagging specific moms with kids in age range) has had the most success (but still very small-scale - a total of maybe 10 kids)
    * Occasional attempts at ‘boosting’ posts advertising studies (most recently, ~6000 views from new parents) has never yielded participants for unpaid studies
    * For now beta-testing labs may advertise via the Lookit page - we send an invite to be an editor, you may need to double check at https://www.facebook.com/pages/?category=invites to find it. There are known problems about the invites being hard to find: https://www.facebook.com/business/help/community/question/?id=1249301125083191
-   * So far most labs have only targeted using English language + "Parents of [age group]" - experimenting with interest targeting and recording results would be a helpful contribution
-
-* Twitter (Kim, Molly) - occasional posts
-   * Engagement w/ participant video on Twitter, but NO participants from this route
+   * Experimenting with interest targeting and recording results would be a helpful contribution
 
 # Potential approaches:
 * Ask participants to tell their friends
@@ -31,7 +32,6 @@ Recruitment has been much improved by (a) switching to a more reliable video rec
    * Share with parent groups online
    * “Office hours” - easy to join group video chat
    * Schedule participants (even though it’s unnecessary) to provide “accountability” when people intend to participate
-* Work on “easy fixes” for parent experience (i.e., things we can fix *without* getting to the bigger stuff planned for development)
 * Cultivate a more active social media presence
    * Regularly posted content - e.g.
       * Info about cognitive development or recent studies, interesting articles
@@ -80,9 +80,3 @@ Recruitment has been much improved by (a) switching to a more reliable video rec
 * Better organize efforts across labs
 * Piggyback on local efforts to send out mailings
 * Actual advertising - e.g. Facebook, Google AdWords, magazine or public transit ad space
-
-# How to evaluate impact
-* Use “how did you hear?” field on participant signup
-* Number of actual participants
-* Demographics of registered participants
-* Actually talk with families who sign up
