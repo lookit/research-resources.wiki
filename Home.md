@@ -2,7 +2,7 @@ Welcome to the research-resources wiki for Lookit! Below is a collection of link
 
 ## I'm a researcher interested in using Lookit! What should I know / how do I stay in the loop?
 * Join the [Lookit-research email list](http://mailman.mit.edu/mailman/listinfo/lookit-research) for updates & discussion
-* Email lookit-tech@mit.edu for access to the Lookit Slack workspace
+* Email lookit-tech@mit.edu for access to the Lookit Slack workspace, where we post technical updates (e.g., new features, known issues)
 * Feel free to fill out the [survey](https://goo.gl/forms/cGpQNPHXSsZmc75W2) collecting info about what people would do with Lookit
 * If you want to get more involved, check out the [list of ways to help](https://github.com/lookit/research-resources/wiki/How-you-can-help) or get in touch!
 
@@ -25,7 +25,7 @@ Welcome to the research-resources wiki for Lookit! Below is a collection of link
 
 * http://lookit.readthedocs.io/en/ - using Lookit, designing studies, local development, etc. If you want to contribute to documentation, it’s easy: the files just live in the lookit-docs repo; fork it and submit a PR.
 * http://lookit.github.io/ember-lookit-frameplayer/ - using specific frames (automatically generated yuidoc docs, based on exp-addons repo)
-* [OLD] [Lookit feature prioritization spreadsheet](https://docs.google.com/spreadsheets/d/1IXsfs8qStKV-vqH5fZaQwyaCxq9IVsamlGj3tEgGOJY/edit?usp=sharing) - now using Github issues + Codetree for planning.
+* Development planning - known issues, planned features, & scheduling: see https://github.com/lookit/ember-lookit-frameplayer/milestones and https://github.com/lookit/lookit-api/milestones. 
 
 ### Codebase:
 
