@@ -1,0 +1,37 @@
+# Starting and stopping data collection
+
+You can start and stop data collection independently and whenever you want. On your study detail page, go to "change state" -> "Start" or "Pause." 
+
+You can also independently switch your study between discoverable (listed at lookit.mit.edu/studies) and non-discoverable (not listed at lookit.mit.edu/studies, but accessible at the direct link). For instance, you may want to start off by making it non-discoverable to do some piloting with families in the lab.
+
+If participants follow a direct link to your study and it is paused, they will see a message like this: https://lookit.mit.edu/studies/c7001e3a-cfc5-4054-a8e0-0f5e520950ab/
+
+# Making changes to your study
+
+If you make other changes to your study - updating the fields in the study details, the age range, the code used, etc. - your study will be automatically "rejected" and will require review by Lookit staff again before you can make it active. This is quick but does require manual action on our part. (Permissions are designed for somewhat larger-scale use rather than a small number of trusted collaborators.) Feel free to contact us ahead of time to coordinate if you need immediate turnaround.
+
+# Monitoring data as it comes in
+
+We strongly recommend reviewing consent videos and looking through data at least twice a week to make sure you become aware of any issues participants are having in a timely manner. (E.g., you want to know if people are confused by your directions, if there's any weird bug with a new version of Firefox, etc.!) 
+
+## Compensating participants
+
+If you are compensating participants, you will also be (for now) emailing them through the Lookit email interface to give them gift cards, using the user IDs you can see in the consent manager and/or the response data.
+
+Participant compensation should never depend on the child's behavior - *even if the child fusses out and/or the data is unusable*. Payment for the parent's/child's time is ethical; accidentally paying the parent to take extraordinary measures to get their child to sit through the study because they think that's necessary to get paid is not :) 
+
+## Parents who ran into a technical problem and want to try again
+
+Sometimes parents may contact you to see if they can try your study again because they had a technical problem or their child wasn't interested the first time. Whether you can use the data may depend on the particular circumstances and your study design, but on a technical level it's fine - you can let the parent know they may see a warning about having already participated but that they can safely ignore it.
+
+## Confirming consent
+
+You will need to review consent videos using the Consent Manager tool and determine whether each one represents clear informed consent. (See https://lookit.readthedocs.io/en/develop/researchers-manage-consent.html) Only after confirming consent do you receive full access to the data collected during the session.
+
+If you come across a video where you think a parent meant to consent to participate, but you do not have an adequate recording, you can email the participant to ask for confirmation. See the 'informed consent guidelines' in the Terms of Use (https://lookit.mit.edu/termsofuse/) for guidance. Here is an example of an email we have sent to confirm consent:
+
+> Thanks so much for participating in the Lookit study "Your baby the physicist" with your child! We really appreciate your time - and you're one of our first participants, so we're extra excited :)
+>  
+> Unfortunately, we don't have a video recording of you saying you agree to participate - we suspect it may not have been clear that you needed to read that out loud. If it's okay for us to view your videos and use the data, could you respond with "Yes, I am this child's parent or legal guardian and we both agreed to participate in this study"? Thanks again, and I'm very sorry for the extra hassle!
+>  
+> If you did NOT mean to consent to participate in the study, no action is required.
