@@ -4,9 +4,9 @@
 
 In order to use Lookit for data collection, researchers must first sign an [institutional agreement](research-resources/Legal/Lookit%20Institutional%20Agreement.pdf) with MIT that lays out each institution's rights and responsibilities. This may require review by a legal or contracts office or an office of sponsored programs depending on the institution. 
 
-The agreement itself is short and closely based on Databrary's agreement (with permission); the meat is in the [Terms of use](https://lookit.mit.edu/termsofuse/) you are agreeing to. Researchers should actually read this carefully as we do impose standards that may in some cases be more stringent than your own IRB's (e.g., with respect to what to flag as deception) and there are several ethical/privacy issues that you may not have encountered without collecting video online. 
+The agreement itself is short and closely based on Databrary's agreement (with permission); the meat is in the [Terms of use](https://lookit.mit.edu/termsofuse/) you are agreeing to. **Researchers should actually read this carefully.** I (literally, empirically) can't stress this enough; it is real content written by a real person and contains non-obvious information about ethical/privacy issues you may not have encountered in the lab. Note that we do impose standards that may in some cases be more stringent than your own IRB's (e.g., with respect to what to flag as deception).
 
-If you are planning a Lookit study, getting the user agreement signed should be your first step because it takes a highly variable amount of time (record so far is three weeks, but budgeting six months is reasonable). It does not require any customization on your part - you just need to send it off to someone at your institution who's authorized to sign on behalf of the institution or who can figure out who is. You do NOT need to have an IRB in progress or approved first; in fact, we'd recommend waiting on that.
+If you are planning a Lookit study, getting the user agreement signed should be your first step because it takes a highly variable amount of time (record so far is three weeks, but budgeting six months is sensible). It does not require any customization on your part - you just need to send it off to someone at your institution who's authorized to sign on behalf of the institution or who can figure out who is. You do NOT need to have an IRB in progress or approved first; in fact, we'd recommend waiting on that.
 
 ## Step 2: Ethics approval
 
@@ -31,7 +31,7 @@ Both researchers and participants are covered by the [privacy policy](https://lo
    * July 23: Assigned a case number at the Innovations & Partnerships office
    * Aug 13: follow up with Innovations & Partnerships office. After conversation & further information, both the contact person there and the director seemed comfortable to sign the agreement - after adding to REB.
 * Goldsmiths/London
-   * Needed MIT to sign a GDPR agreement before they could agree; MIT is okay with substance but does not agree to application of English law, currently held up at MIT OGC
+   * Needed MIT to sign a GDPR agreement before they could agree; MIT is okay with substance but does not agree to application of English law, got held up at MIT OGC for several months but did get signed.
 * BC
    * Data security team reviewed agreement in some detail, did not request changes
 * UCSD
