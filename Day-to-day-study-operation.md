@@ -4,7 +4,7 @@ You can start and stop data collection independently and whenever you want. On y
 
 You can also independently switch your study between discoverable (listed at lookit.mit.edu/studies) and non-discoverable (not listed at lookit.mit.edu/studies, but accessible at the direct link). For instance, you may want to start off by making it non-discoverable to do some piloting with families in the lab.
 
-If participants follow a direct link to your study and it is paused, they will see a message like this: https://lookit.mit.edu/studies/c7001e3a-cfc5-4054-a8e0-0f5e520950ab/
+If participants follow a direct link to your study and it is paused, they will see a message [like this](https://lookit.mit.edu/studies/c7001e3a-cfc5-4054-a8e0-0f5e520950ab/).
 
 # Making changes to your study
 
@@ -22,7 +22,7 @@ Participant compensation should never depend on the child's behavior - *even if 
 
 The exception to the above guideline is that if someone tries the study but only gets a very short way in (maybe only consent), then comes back and does the study again, you would generally pay them just once - even if you might have erred on the side of caution and paid them even for the first attempt. 
 
-You are free to put limits on how many times / how often people can participate and be compensated, and to require that the child be, say, in the age range for the study in order to participate. Basically, stuff the parent can know before they get started is fair game. (But be careful and err on the side of payment if there is any discrepancy between your listed age range - e.g. "for three-year-olds" - and the min/max used for automatic warnings; see (the docs)[https://lookit.readthedocs.io/en/develop/researchers-using-platform.html#creating-a-study].) If a parent participates with a child well outside the age range, you might want to email them to thank them for participating, let them know it's fine to check out the study and you hope they found it interesting but since this is for x-month-olds you won't be able to use their data or provide compensation.
+You are free to put limits on how many times / how often people can participate and be compensated, and to require that the child be, say, in the age range for the study in order to participate. Basically, stuff the parent can know before they get started is fair game. (But be careful and err on the side of payment if there is any discrepancy between your listed age range - e.g. "for three-year-olds" - and the min/max used for automatic warnings; see [the docs](https://lookit.readthedocs.io/en/develop/researchers-using-platform.html#creating-a-study).) If a parent participates with a child well outside the age range, you might want to email them to thank them for participating, let them know it's fine to check out the study and you hope they found it interesting but since this is for x-month-olds you won't be able to use their data or provide compensation.
 
 Rarely, adults without children may check out a study and even make a consent recording. We tell our students not to do this but you never know :) To avoid feeling obligated to pay them (which would probably be surprising to them too) you're welcome to state in your compensation info that the child needs to be visible in the consent video. (You don't actually have to enforce that for people who get the kid later, which is reasonable - but this way if someone ONLY submits the consent video and doesn't have a child present, you don't have to pay them.) 
 
@@ -32,9 +32,9 @@ Sometimes parents may contact you to see if they can try your study again becaus
 
 ## Confirming consent
 
-You will need to review consent videos using the Consent Manager tool and determine whether each one represents clear informed consent. (See https://lookit.readthedocs.io/en/develop/researchers-manage-consent.html) Only after confirming consent do you receive full access to the data collected during the session.
+You will need to review consent videos using the Consent Manager tool and determine whether each one represents clear informed consent. (See [the docs](https://lookit.readthedocs.io/en/develop/researchers-manage-consent.html).) Only after confirming consent do you receive full access to the data collected during the session.
 
-If you come across a video where you think a parent meant to consent to participate, but you do not have an adequate recording, you can email the participant to ask for confirmation. See the 'informed consent guidelines' in the Terms of Use (https://lookit.mit.edu/termsofuse/) for guidance. Here is an example of an email we have sent to confirm consent:
+If you come across a video where you think a parent meant to consent to participate, but you do not have an adequate recording, you can email the participant to ask for confirmation. See the 'informed consent guidelines' in the [Terms of Use](https://lookit.mit.edu/termsofuse/) for guidance. Here is an example of an email we have sent to confirm consent:
 
 > Thanks so much for participating in the Lookit study "Your baby the physicist" with your child! We really appreciate your time - and you're one of our first participants, so we're extra excited :)
 >  
