@@ -23,8 +23,8 @@ Welcome to the research-resources wiki for Lookit! Below is a collection of link
 
 ### Documentation: 
 
-* http://lookit.readthedocs.io/en/ - using Lookit, designing studies, local development, etc. If you want to contribute to documentation, it’s easy: the files just live in the lookit-docs repo; fork it and submit a PR.
-* http://lookit.github.io/ember-lookit-frameplayer/ - using specific frames (automatically generated yuidoc docs, based on exp-addons repo)
+* http://lookit.readthedocs.io/en/ - using Lookit, designing studies, local development, etc. Anything technical or that depends on the codebase should be there, info about project status / recruitment / etc. should be here.
+* http://lookit.github.io/ember-lookit-frameplayer/ - using specific frames (automatically generated yuidoc docs based on the frame code in ember-lookit-frameplayer)
 * Development planning - known issues, planned features, & scheduling: see https://github.com/lookit/ember-lookit-frameplayer/milestones and https://github.com/lookit/lookit-api/milestones. 
 
 ### Codebase:
