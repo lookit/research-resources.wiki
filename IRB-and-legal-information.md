@@ -18,6 +18,14 @@ You can find resources for writing your IRB protocol in this repo under [Legal](
 
 Both researchers and participants are covered by the [privacy policy](https://lookit.mit.edu/privacy/).
 
+# Sub-processors and information about GDPR compliance/DPAs
+
+AWS S3 (data storage, video and stimuli): https://aws.amazon.com/service-terms/
+GCP (data storage, databases; temporary data storage, video (.zip downloads); platform and study hosting/deployment): https://cloud.google.com/security/gdpr/resource-center/contracts-and-terms
+Pipe (video streaming): https://addpipe.com/gdpr
+Sentry (error reporting): https://sentry.io/security/#hipaa-and-hitech
+Center for Open Science (temporarily providing support for hosting & deployment, but not actually storing/processing data themselves): https://cos.io/blog/were-committed-gdpr-heres-how/
+
 # Current status of institutional agreements
 
 * American University - signed
