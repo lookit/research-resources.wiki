@@ -2,7 +2,7 @@ Welcome to the research-resources wiki for Lookit! Below is a collection of link
 
 ## I'm a researcher interested in using Lookit! What should I know / how do I stay in the loop?
 * Join the [Lookit-research email list](http://mailman.mit.edu/mailman/listinfo/lookit-research) for updates & discussion
-* Email lookit-tech@mit.edu for access to the Lookit Slack workspace, where we post technical updates (e.g., new features, known issues)
+* [Join the Lookit Slack workspace](https://join.slack.com/t/lookit-mit/shared_invite/enQtNzI0MTE2MzAzMzE4LTM3NTBlM2YxZWQ5Zjc4NjhiNGNhODNiNmQ3Mzg5NzYzYmY1ZTUwZDVlY2NkN2I5ZGRhNjQ0YTM3MTZjNTNmY2Y), where we post technical updates (e.g., new features, known issues)
 * Feel free to fill out the [survey](https://goo.gl/forms/cGpQNPHXSsZmc75W2) collecting info about what people would do with Lookit
 * If you want to get more involved, check out the [list of ways to help](https://github.com/lookit/research-resources/wiki/How-you-can-help) or get in touch!
 
