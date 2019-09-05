@@ -9,14 +9,13 @@ Welcome to the research-resources wiki for Lookit! Below is a collection of link
 ## Resources about the Lookit platform:
 
 * [3-year plan](https://docs.google.com/spreadsheets/d/1b2u4NE75IdbNBVRnh6wQgrZmXVPTNlKv-IazUOWUp5Q/edit?usp=sharing)
-* MITili [white paper](research-resources/Documents/lookit-onepager.pdf) and [one-pager](research-resources/Documents/lookit-onepager.pdf)
-* [Thesis defense slides](research-resources/Slides/KS%20thesis%20defense%20slides.pdf)      
+* MITili [white paper](research-resources/blob/master/Documents/lookit-onepager.pdf) and [one-pager](research-resources/Documents/lookit-onepager.pdf)
+* [Thesis defense slides](research-resources/blob/master/Slides/KS%20thesis%20defense%20slides.pdf)      
 * Lookit papers ([1](http://www.mitpressjournals.org/doi/full/10.1162/OPMI_a_00002), [2](http://www.mitpressjournals.org/doi/full/10.1162/OPMI_a_00001))
 * [Lookit overview video](https://www.youtube.com/watch?v=CcoHO5-NDwM)
 * [Video data from test studies](https://osf.io/mbcu2/) (email Kim for access)
 * [Photos and video that can be used for publicity](https://drive.google.com/drive/folders/0B3TF9B9t1AZnYnBSdXk3aXpJQ1E)
-* [OLD] [Ideas for fun studies](https://docs.google.com/spreadsheets/d/1FFTkCM782YvDn3AobO6SkhY5nZuggVlRaxKRUE9R40M/edit?usp=sharing)
-* [Chapter 5 of Kim's thesis](research-resources/Documents/Thesis_Ch5_KS.pdf) which lays out functionality as of Fall 2017
+* [Chapter 5 of Kim's thesis](research-resources/blob/master/Documents/Thesis_Ch5_KS.pdf) which lays out functionality as of Fall 2017
 * [Recruitment materials (flyers, brochures, etc.)](research-resources/tree/master/Recruitment)
 
 ## Software development - resources
