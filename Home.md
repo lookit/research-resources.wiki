@@ -10,7 +10,7 @@ Welcome to the research-resources wiki for Lookit! Below is a collection of link
 
 * [3-year plan](https://docs.google.com/spreadsheets/d/1b2u4NE75IdbNBVRnh6wQgrZmXVPTNlKv-IazUOWUp5Q/edit?usp=sharing)
 * MITili [white paper](https://github.com/lookit/research-resources/blob/master/Documents/lookit-overview.pdf) and [one-pager](https://github.com/lookit/research-resources/blob/master/Documents/lookit-onepager.pdf)
-* [Thesis defense slides](research-resources/blob/master/Slides/KS%20thesis%20defense%20slides.pdf)      
+* [Thesis defense slides](https://github.com/lookit/research-resources/blob/master/Slides/KS%20thesis%20defense%20slides.pdf)      
 * Lookit papers ([1](http://www.mitpressjournals.org/doi/full/10.1162/OPMI_a_00002), [2](http://www.mitpressjournals.org/doi/full/10.1162/OPMI_a_00001))
 * [Lookit overview video](https://www.youtube.com/watch?v=CcoHO5-NDwM)
 * [Video data from test studies](https://osf.io/mbcu2/) (email Kim for access)
