@@ -16,7 +16,7 @@ Welcome to the research-resources wiki for Lookit! Below is a collection of link
 * [Video data from test studies](https://osf.io/mbcu2/) (email Kim for access)
 * [Photos and video that can be used for publicity](https://drive.google.com/drive/folders/0B3TF9B9t1AZnYnBSdXk3aXpJQ1E)
 * [Chapter 5 of Kim's thesis](https://github.com/lookit/research-resources/blob/master/Documents/Thesis_Ch5_KS.pdf) which lays out functionality as of Fall 2017
-* [Recruitment materials (flyers, brochures, etc.)](research-resources/tree/master/Recruitment)
+* [Recruitment materials (flyers, brochures, etc.)](https://github.com/lookit/research-resources//tree/master/Recruitment)
 
 ## Software development - resources
 
