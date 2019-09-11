@@ -2,7 +2,7 @@
 
 ## Step 1: user agreement
 
-In order to use Lookit for data collection, researchers must first sign an [institutional agreement](research-resources/Legal/Lookit%20Institutional%20Agreement.pdf) with MIT that lays out each institution's rights and responsibilities. This may require review by a legal or contracts office or an office of sponsored programs depending on the institution. 
+In order to use Lookit for data collection, researchers must first sign an [institutional agreement](https://github.com/lookit/research-resources/blob/master/Legal/Lookit%20Institutional%20Agreement.pdf) with MIT that lays out each institution's rights and responsibilities. This may require review by a legal or contracts office or an office of sponsored programs depending on the institution. 
 
 The agreement itself is short and closely based on Databrary's agreement (with permission); the meat is in the [Terms of use](https://lookit.mit.edu/termsofuse/) you are agreeing to. **Researchers should actually read this carefully:** it is real content written by a real person and contains non-obvious information about ethical/privacy issues you may not have encountered in the lab. Note that we do impose standards that may in some cases be more stringent than your own IRB's. At the time you submit the signed agreement, you will also need to complete [a quick quiz about the terms](https://forms.gle/Eom9bTERGcc2EcY86) to make sure we're all on the same page.
 
