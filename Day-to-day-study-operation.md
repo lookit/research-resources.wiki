@@ -41,3 +41,7 @@ If you come across a video where you think a parent meant to consent to particip
 > Unfortunately, we don't have a video recording of you saying you agree to participate - we suspect it may not have been clear that you needed to read that out loud. If it's okay for us to view your videos and use the data, could you respond with "Yes, I am this child's parent or legal guardian and we both agreed to participate in this study"? Thanks again, and I'm very sorry for the extra hassle!
 >  
 > If you did NOT mean to consent to participate in the study, no action is required.
+
+## Sending child-related data to families
+
+Parents are able to review their study video in the Lookit interface. If you would like to send them additional information related to their participation, please try to do so using the "Message Participants" interface. That interface supports html but does not allow attachments. If you need to share files with the families, please share a link to the file. For example, Dropbox Business allows file-sharing links to be password-protected with an expiration date.
