@@ -45,3 +45,7 @@ If you come across a video where you think a parent meant to consent to particip
 ## Sending child-related data to families
 
 Parents are able to review their study video in the Lookit interface. If you would like to send them additional information related to their participation, please try to do so using the "Message Participants" interface. That interface supports html but does not allow attachments. If you need to share files with the families, please share a link to the file. For example, Dropbox Business allows file-sharing links to be password-protected with an expiration date.
+
+## If a parent requests video deleted, or you need to delete video for any other reason
+
+Please contact Lookit - this is very doable. Essentially we'll need the session ID and can then delete the appropriate video records (by searching for that session ID on the admin interface) as well as the actual videos (by searching for the session ID in the S3 bucket). If a parent invokes GDPR, please contact Lookit (complying is straightforward but we'll consult with OGC).
