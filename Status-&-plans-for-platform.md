@@ -108,7 +108,7 @@ Eventually, we envision the Lookit team consisting of approximately the followin
 
 # Funding - grants for initial investment
 
-See [working draft budget](https://docs.google.com/spreadsheets/d/1z2D_WXIkrvjQ7INd6wiZ4uNK-Gg7SmdS_VZZ8-tWm_Q/edit?usp=sharing). 
+See [working draft budget](https://docs.google.com/spreadsheets/d/1z2D_WXIkrvjQ7INd6wiZ4uNK-Gg7SmdS_VZZ8-tWm_Q/edit?usp=sharing), may need to request access. 
 
 Existing/committed: 
 * [previous] gift to ECCL from Jeff Halis
