@@ -12,7 +12,7 @@ If you are planning a Lookit study, getting the user agreement signed should be 
 
 A researcher using Lookit applies to their own institution's IRB for approval. Except for our involvement in a small set of initial studies, MIT is not considered to be engaged in human subjects research by running Lookit. 
 
-You can find resources for writing your IRB protocol in this repo under [Legal](https://github.com/lookit/research-resources/tree/master/Legal). Examples of approved protocols from other institutions are available upon request.
+You can find resources for writing your IRB protocol in this repo under [Legal](https://github.com/lookit/research-resources/tree/master/Legal). In addition to giving an overview of how data collection on Lookit works and what protections are included for participant data, you will likely need to apply for a waiver of the usual requirement to collect written consent from participants so that you can rely on videorecorded statements. (The statements parents make on Lookit are better evidence of true informed consent than commonly-approved checkboxes for online studies, and so far this has not been an issue.) Examples of approved protocols from other institutions are available upon request.
 
 # Privacy policy
 
@@ -47,7 +47,7 @@ Center for Open Science (temporarily providing support for hosting & deployment,
 * BC
    * Data security team reviewed agreement in some detail, did not request changes
 * UCSD
-   * Pending edits to allow EU participants
+   * Requested edits to officially allow EU participants, which we made
 
 
 
