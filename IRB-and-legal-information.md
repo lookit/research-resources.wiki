@@ -1,4 +1,4 @@
-# How it works
+# How researchers set up to use Lookit
 
 ## Step 1: user agreement
 
@@ -43,23 +43,8 @@ Center for Open Science (temporarily providing support for hosting & deployment,
 * American University - signed
 * Stanford - signed
 * Yeshiva - signed
-* MIT
-   * Just have PI sign and give OGC a copy; OGC does not need to countersign since agreement would be with itself.
-* Toronto
-   * July 9th: Contacted the Director of Human Research Ethics (signatory)
-   * July 21: Director contacted the Innovations & Partnerships office to run some potential issues by them before signing, primarily she was concerned with regulations if Canadian identifiable data would be stored in the US, or US data crossing the border, etc. 
-   * July 23: Assigned a case number at the Innovations & Partnerships office
-   * Aug 13: follow up with Innovations & Partnerships office. After conversation & further information, both the contact person there and the director seemed comfortable to sign the agreement - after adding to REB.
-* Goldsmiths/London
-   * Needed MIT to sign a GDPR agreement before they could agree; MIT is okay with substance but does not agree to application of English law, got held up at MIT OGC for several months but did get signed.
-* BC
-   * Data security team reviewed agreement in some detail, did not request changes
-* UCSD
-   * Requested edits to officially allow EU participants, which we made
-
-
-
-
-
-
-      
+* MIT - does not require institutionally-signed agreement
+* Toronto - in progress?
+* Goldsmiths London - signed, including GDPR agreement
+* BC - approved?, awaiting signed copy
+* UCSD - approved?, awaiting signed copy
