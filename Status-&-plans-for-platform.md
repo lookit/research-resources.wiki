@@ -1,8 +1,8 @@
 # Current status
 
-We are not yet hosting studies from other labs, except a limited number of collaborations solicited in the service of current priorities (e.g., due to funding arrangements or recruitment potential). However, interested researchers are encouraged to get their studies ready following the directions at [UPDATED: Preparing your study for Lookit](https://github.com/lookit/research-resources/wiki/UPDATED:-Preparing-your-study-for-Lookit).
+We are currently only hosting a limited number of collaborations solicited in the service of current priorities (e.g., due to funding arrangements or recruitment potential). However, interested researchers are encouraged to get their studies ready following the directions at [UPDATED: Preparing your study for Lookit](https://github.com/lookit/research-resources/wiki/UPDATED:-Preparing-your-study-for-Lookit).
 
-Our goal is to get the system up and running for everyone as soon as possible, which unfortunately means not dedicating too much time to helping run individual studies during software development. See the [3-year-plan](https://docs.google.com/spreadsheets/d/1b2u4NE75IdbNBVRnh6wQgrZmXVPTNlKv-IazUOWUp5Q/edit?usp=sharing) for what the timeline looks like.
+Our goal is to get the system up and running for everyone as soon as possible, which unfortunately means not dedicating too much time to helping run individual studies while we finish preparing for launch.
 
 Current & committed studies:
 
@@ -13,43 +13,9 @@ Current & committed studies:
 * Impact of verbal labels on infant category formation - infants/toddlers, preferential looking - collecting data (Bria Long, Mike Frank)
 * Baby laughter - collecting data (Caspar Addyman)
 * Intermodal matching - collecting data (Halie Olson, Rebecca Saxe)
-
-* Neonatal imitation of parent facial expression (Laurie Bayet)
-* Action planning in autism (Pawan Sinha)
-* Approximate number system acuity in deaf & hard of hearing children (Stacee Stantos)
-
-* Counting /  number knowledge (Dave Barner)
-* Receptive vocabulary (??)
-* Math games RCT (Liz Spelke / Esther Duflo)
-* Evaluating literacy interventions (Reach Every Reader, Harvard/MIT)
-
-# Getting to launch: what do we need?
-
-1. [COMPLETE] Transition to a multi-lab platform
-
-2. [COMPLETE] IRB protocol setup
-
-3. [COMPLETE] Tech licensing office agreement - all Lookit code disclosed to MIT, released under open-source license & copyright holders adjusted by COS
-
-4. [In progress] Ability to accept payment from other labs for use of platform (in progress)
-
-	We’re working with BCS HQ on the best way to set up to accept payment for services as an MIT entity. We can set this up as a “balance sheet” cost object. We’ll also need to work with legal counsel (Contracts) to work out language and any other considerations. MIT has an short I-Corps course that would also provide some support on “market research.”
-
-5. [In progress] Coverage of standard developmental designs with well-documented general-purpose frames, and documentation about how to adapt example designs
-
-	Right now, setting up a new study on Lookit generally involves Kim implementing at least one custom frame; this is not a viable path for most researchers, and is far less efficient than deliberately designing frames to cover standard use cases from the start. Extensive documentation will likewise be more efficient than guiding labs individually. Documentation should cover not only the technical side of implementation, but design considerations given the non-interactive setup (e.g., word choice and tone for instructions; the importance of clear debriefing information; keeping parents apprised of progress through the study). See Github issues, particularly on exp-addons branch, for plans.
-
-6. [In progress] Some additional functionality for the platform, primarily researcher-facing. See Github issues, particularly on lookit-api branch, for plans. We now have a full-time developer, Rico Rodriguez, who's hard at work making the platform more powerful and usable!
-
-7. [In progress] Ability to contract for continued programming support and to hire at least 1-2 staff members besides me, with reasonable term contracts - i.e., funding.
-
-6. [In progress] A larger, more engaged userbase, and the ability to leverage publicity
-
-	We don’t need to have a huge userbase before we start putting substantially more content up, but we do need for recruitment not to simply rely on calling from databases. The pieces I think are critical before launch are (a) having at least one simple, fun, “permanent” study per age range up so that we can make use of any publicity; (b) starting recruitment efforts so we have a better understanding of the yield and challenges before hiring for this work, and so that when a new study is put online at least some people already registered will try it; (c) an automated way to let registered users know about new studies (see development spreadsheet, email functionality); (d) a way to reward families for their participation (see development spreadsheet, point system). 
-
-
-
-
+* Neonatal imitation of parent facial expression - piloting (Laurie Bayet)
+* Action planning in autism (Pawan Sinha) - in preparation
+* Approximate number system acuity in deaf & hard of hearing children (Stacee Stantos) - in preparation
 
 # Proposed staff roles
 Eventually, we envision the Lookit team consisting of approximately the following people: 
@@ -143,10 +109,9 @@ At steady state, we will need funding for software maintenance and staffing. Pot
    * Running a study for 6 months at $500/month = $3000 = hiring an undergrad for 6 weeks during the summer. (Many labs use “volunteer” undergrad labor, though; regardless of whether that’s ethical, we can’t compete.)
    * Cost to run a child in an in-person lab, compared to on Lookit (once recruitment is faster online)
    * Hosting & services to set up an instance themselves (assuming skilled developer time is free): e.g., using Pipe (200/mo), Amazon S3 for storage (~50/mo), hosting (~150/mo). 
+This could be set up as a “balance sheet” cost object at MIT; we would need to work with legal counsel (Contracts) to work out language and any other considerations. MIT has an short I-Corps course that would also provide some support on “market research.”
 
 * Continue to write grants, e.g. for specific feature development of use to a particular study, to defray overall costs of development (so that ongoing development doesn’t have to be covered by all users), and/or ongoing partnership with another institution
-
-* Being folded into e.g. MIT QI
 
 * Corporate use. In principle, opening up some uses of the platform or data to carefully-selected companies could benefit both the project and the public. Academic researchers aren’t the only ones doing research that could potentially benefit children and families, although they are more likely to be interested in publishing their results and less likely to profit from them. Rather than excluding companies from using Lookit altogether, I think it makes sense to (eventually) build a set of criteria that determine independently (a) whether research can be conducted using Lookit at all, (b) whether it can be posted to the Lookit studies page, and (c) what rate the researcher should pay. A few examples of potential models:
 Companies can pay at a higher rate to run “non-discoverable” studies (not shown on the Lookit studies page) simply to use the setup. They recruit participants on their own using their customer lists. Due to the company’s use of Lookit to run their study, these participants are now registered on Lookit and may also want to participate in other (academic) studies!
