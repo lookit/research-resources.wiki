@@ -1,16 +1,14 @@
 Researchers: do you want to join us in making Lookit happen? We’d be delighted to have help! 
 
-The caveats, with apologies: 
-
-* We can’t give you much (concretely) in exchange. We don’t have extra funding, and given that time is the limiting factor on progress here, it would probably negate the helpfulness of the help on our end if we e.g. put your study up on Lookit early. We also don’t want to get into managing promises to give some people early/free/otherwise privileged access at this point. 
-
-* Unfortunately, we can’t spend much time teaching or closely supervising volunteers’ contributions (e.g., getting you up to speed on technologies used in the codebase) if we want other stuff to move forward. More independent help is more helpful help :)
-
-BUT: If you just want to see this happen (perhaps because you’d like to use it) and be as awesome as possible as soon as possible... we’d be very grateful! You get the personal satisfaction of having influence on the project, and whatever recognition you want. ([Join us here!](https://lookit.mit.edu/scientists/))  Here are some ideas - let me know if you’re interested in chipping in! 
+Here are some ideas:
 
 * **Tutorial feedback and peer support**: One of the most helpful things you can do at this point is to complete the Lookit tutorial and offer feedback, as described in [UPDATED: Preparing your study for Lookit](https://github.com/lookit/research-resources/wiki/UPDATED:-Preparing-your-study-for-Lookit). You can also answer questions from other researchers as they complete the tutorial!
 
 * **Software development:** [Set up for local development](https://lookit.readthedocs.io/en/develop/developing-frames.html) on the Lookit codebase, then... Choose a small task from Github issues and implement it, write unit tests, and make a PR. Or do a code review of existing code or another contributor’s PR. Or suggest features you’d like to see, and think about what they might look like.
+
+* **Improving sitewide surveys**: Two possible projects that don't require technical expertise:
+   * Right now we have a small set of checkboxes for various characteristics that parents can select from when registering a child - ASD, multiple birth, deaf, hard of hearing, dyslexic. It would be useful to have a more comprehensive set of options, but when we started listing conditions/characteristics off the tops of our heads we realized we don't have a good idea of the relative frequencies of various conditions -- or their relative frequencies in specialized research - to put together an appropriate set of options (that won't leave parents wondering why e.g. Down Syndrome is there but another trisomy isn't). This would be a great project for someone to take on - figure out a principled way to build a list, survey experimenters and/or families, etc., and propose an extension.
+   * The family demographic survey is also somewhat haphazard - it definitely provides useful information but no individual question has been considered as carefully as it might ideally be (and there may be questions left off). E.g., should we really be querying annual income in USD in increments of 10K up to 200K? What bins would be most appropriate? Do families interpret the question the same way or do we need to clarify the wording? Could we switch to a gender question that isn't literally "other"-ing both on the demographic survey and for children? What is best practice there - offering a custom write-in, just offering non-binary? Another great project for someone to take on and come back with recommendations. 
 
 * **Documentation:** Learn to implement studies using the staging site. Work on a guide for others to do the same. Include the stuff that confused you along the way, but that you later figured out. Or add to this wiki with general best practices for online research (e.g., showing stimuli ahead of time where possible, how to do parent blinding, how to keep instructions short).
 
