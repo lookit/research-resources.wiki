@@ -6,9 +6,11 @@ In order to use Lookit for data collection, researchers must first sign an [inst
 
 The agreement itself is short and closely based on Databrary's agreement (with permission); the meat is in the [Terms of use](https://lookit.mit.edu/termsofuse/) you are agreeing to. **Researchers should actually read this carefully:** it is real content written by a real person and contains non-obvious information about ethical/privacy issues you may not have encountered in the lab. Note that we do impose standards that may in some cases be more stringent than your own IRB's.
 
-If you are planning a Lookit study, getting the user agreement signed should be your first step because it takes a highly variable amount of time (record so far is three weeks, but budgeting six months is sensible). It does not require any customization on your part - you just need to send it off to someone at your institution who's authorized to sign on behalf of the institution or who can figure out who is. You do NOT need to have an IRB in progress or approved first; in fact, we'd recommend waiting on that.
+If you are planning a Lookit study, getting the user agreement signed should be your first step because it takes a highly variable amount of time (record so far is three weeks, but budgeting six months is sensible). It does not require any customization on your part - you just need to send it off to someone at your institution who's authorized to sign on behalf of the institution or who can figure out who is. 
 
-The one exception is that researchers at MIT, completing studies approved by MIT's IRB, do not require the signature of an MIT authorized signer. However, the MIT PI still needs to sign and return the agreement.
+In general, you do NOT need to have an IRB protocol to use Lookit in progress or approved first. In some cases, though, the office that signs the agreement may ask that you obtain ethical approval first.
+
+The one exception to this process is that researchers at MIT, completing studies approved by MIT's IRB, do not require the signature of an MIT authorized signer. However, the MIT PI still needs to sign and return the agreement.
 
 Once you have the user agreement signed by the PI and institution's authorized signer (if applicable), you must:
 - Complete [this quick quiz about the Terms of Use](https://forms.gle/Eom9bTERGcc2EcY86)
