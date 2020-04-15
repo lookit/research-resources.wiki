@@ -2,15 +2,29 @@
 
 ## Step 1: user agreement
 
+### What it is
+
 In order to use Lookit for data collection, researchers must first sign an [institutional agreement](https://github.com/lookit/research-resources/blob/master/Legal/Lookit%20Institutional%20Agreement.pdf) with MIT that lays out each institution's rights and responsibilities. This may require review by a legal or contracts office or an office of sponsored programs depending on the institution. 
 
 The agreement itself is short and closely based on Databrary's agreement (with permission); the meat is in the [Terms of use](https://lookit.mit.edu/termsofuse/) you are agreeing to. **Researchers should actually read this carefully:** it is real content written by a real person and contains non-obvious information about ethical/privacy issues you may not have encountered in the lab. Note that we do impose standards that may in some cases be more stringent than your own IRB's.
 
-If you are planning a Lookit study, getting the user agreement signed should be your first step because it takes a highly variable amount of time (record so far is three weeks, but budgeting six months is sensible). It does not require any customization on your part - you just need to send it off to someone at your institution who's authorized to sign on behalf of the institution or who can figure out who is. 
+### How to get it signed
+
+If you are planning a Lookit study, getting the user agreement signed should be your first step because it takes a highly variable amount of time (record so far is under two weeks, but budgeting six months is sensible). It does not require any customization on your part - you just need to send it off to someone at your institution who's authorized to sign on behalf of the institution or who can figure out who is. The following offices have approved the access agreement:
+
+* Contracts - NYU, Wisconsin, Stanford
+* VP Finance - Haskins
+* Partnerships - Toronto
+* University/Industry Liason - UBC
+* Department head - Goldsmiths London
+* Provost - Yeshiva
+* Sponsored programs - American University
 
 In general, you do NOT need to have an IRB protocol to use Lookit in progress or approved first. In some cases, though, the office that signs the agreement may ask that you obtain ethical approval first.
 
 The one exception to this process is that researchers at MIT, completing studies approved by MIT's IRB, do not require the signature of an MIT authorized signer. However, the MIT PI still needs to sign and return the agreement.
+
+### Sending it to Lookit
 
 Once you have the user agreement signed by the PI and institution's authorized signer (if applicable), you must:
 - Complete [this quick quiz about the Terms of Use](https://forms.gle/Eom9bTERGcc2EcY86)
