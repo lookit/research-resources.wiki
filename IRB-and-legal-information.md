@@ -10,7 +10,9 @@ The agreement itself is short and closely based on Databrary's agreement (with p
 
 ### How to get it signed
 
-If you are planning a Lookit study, getting the user agreement signed should be your first step because it takes a highly variable amount of time (record so far is under two weeks, but budgeting six months is sensible). It does not require any customization on your part - you just need to send it off to someone at your institution who's authorized to sign on behalf of the institution or who can figure out who is. The following offices have approved the access agreement:
+If you are planning a Lookit study, getting the user agreement signed should be your first step because it takes a highly variable amount of time (record so far is under two weeks, but budgeting six months is sensible). It does not require any customization on your part - you just need to send it off to someone at your institution who's authorized to sign on behalf of the institution or who can figure out who is. 
+
+Unfortunately the appropriate office varies by institution. If you've previously set up to use Databrary, try contacting the office that signed off on that. The following offices have approved the access agreement:
 
 * Contracts - NYU, Wisconsin, Stanford
 * VP Finance - Haskins
