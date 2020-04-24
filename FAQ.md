@@ -20,6 +20,20 @@ Longer answer: Yes, and we want to support this much more fully in the future. F
 
 We're thinking about this long-term but it hasn't been an immediate priority, especially as we're largely funded by the US government. Ideas/comments on how it'd ideally be set up are very welcome [here](https://github.com/lookit/research-resources/wiki/Study-approval-process).
 
+## Where is the data stored?
 
-## 
+A1) In the USA.
 
+A2) Video data is stored primarily on Amazon S3. Lookit (including databases with participant and session data) is hosted on Google Cloud Platform.
+
+## How is participant data secured?
+
+Non-video data, including PI/SPI such as children's birthdates and nicknames, are stored using the Google Cloud SQL service of the Google Cloud Platform; the data security measures implemented by the Google Cloud Platform transitively apply to these data. All data are encrypted at rest using AES-256, and encrypted in transit when moving outside Google infrastructure. For an extensive treatment of the security-related provisions of this cloud infrastructure, please see Google's white paper (https://cloud.google.com/security/infrastructure/design/resources/google_infrastructure_whitepaper_fa.pdf). Service Accounts are used for all services provided by the Google Cloud Platform project instance. Permissions for access to data via the Lookit interface and API are handled using Django Guardian according to best practices. 
+
+Researchers are responsible for the security of their Lookit (OSF) credentials and for the security of data that they download using Lookit, although the platform is engineered with a focus on making it more difficult to accidentally disclose sensitive information. (For instance, consent must be confirmed before session data or video are accessible; child names and birthdates are by default omitted from session data downloads.)
+
+Video data are routed securely from the web client to Amazon S3 through the Pipe media player (https://www.addpipe.com/), but not stored by Pipe. The requisite credentials for both accounts are encrypted and stored in the etcd database of a Google Kubernetes Engine instance, per the defaults provided by the platform. Video data are encrypted at rest on S3 using AES-256. 
+
+All dependencies for the Lookit-api and Ember-lookit-frameplayer repositories are continuously scanned by Github for security vulnerabilities, and the unit tests conducted as part of our CI/CD pipeline whenever code is updated cover many of the platform-specific security considerations (e.g. regarding appropriate access to specific data for specific roles). 
+
+We are currently conducting a security risk assessment and detailed manual penetration testing with an outside security firm prior to launch. 
