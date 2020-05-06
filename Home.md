@@ -3,7 +3,7 @@ Welcome to the research-resources wiki for Lookit! Below is a collection of link
 ## I'm a researcher interested in using Lookit! What should I know / how do I stay in the loop?
 * Check out our March 2020 [APS Observer article](https://www.psychologicalscience.org/observer/kids-in-their-comfort-zones) which describes the current status of Lookit and how you can get your study ready! For more detail about what getting your study ready involves, see [UPDATED: Preparing your study for Lookit](https://github.com/lookit/research-resources/wiki/UPDATED:-Preparing-your-study-for-Lookit).
 * [Join the Lookit Slack workspace](https://join.slack.com/t/lookit-mit/shared_invite/enQtNzU4MDAzNjYwMTAwLTZhNDM0NzU2MGMxZWNhZjcxZDU1ZWUyYzIzZjlkM2UyNTRiZjkyZmEwZjMxOGVmMDM3ZmNlNzMwM2Q5NTYwODU). **This is our primary channel for communication** about new features, current status, etc. and has a lot of participating researchers (about 170 at last count)! This is where you should go first to ask a question you can't find addressed here or in the docs, because current users may be able to help you.
-* Join the [Lookit-research email list](http://mailman.mit.edu/mailman/listinfo/lookit-research) for occasional updates
+* Join the [Lookit-research email list](http://mailman.mit.edu/mailman/listinfo/lookit-research) for occasional (2-4x/year) progress updates.
 * Feel free to fill out the [survey](https://goo.gl/forms/cGpQNPHXSsZmc75W2) collecting info about what people would do with Lookit
 * If you want to get more involved, check out the [list of ways to help](https://github.com/lookit/research-resources/wiki/How-you-can-help)!
 
