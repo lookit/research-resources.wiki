@@ -4,6 +4,8 @@ Because Lookit is a shared platform with a shared reputation, it benefits all of
 
 To make sure all studies meet community standards, we require two forms of review before studies are posted. While this may feel like an "extra step" compared with in-lab research, it's an opportunity to improve both the participant experience and the science - saving you time later. 
 
+If you are currently preparing a study on the staging server, before Lookit's "official" launch, you can still go ahead and do these steps so you're completely ready!
+
 0. You get your study working smoothly, the way you want it to, and make any revisions from within-lab feedback.
 
 1. Peer review: You post a preview link for your study on the Lookit Slack and gather some feedback from researchers _outside your group_. This is like showing your study at lab meeting - to a bunch of fresh eyes. They're looking for things like:
