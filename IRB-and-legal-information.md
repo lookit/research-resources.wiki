@@ -38,7 +38,18 @@ A researcher using Lookit applies to their own institution's IRB for approval. E
 
 You can find resources for writing your IRB protocol in this repo under [Legal](https://github.com/lookit/research-resources/tree/master/Legal). In addition to giving an overview of how data collection on Lookit works and what protections are included for participant data, you will likely need to apply for a waiver of the usual requirement to collect written consent from participants so that you can rely on videorecorded statements. (The statements parents make on Lookit are better evidence of true informed consent than commonly-approved checkboxes for online studies, and so far this has not been an issue.) Examples of approved protocols from other institutions are available upon request.
 
-Lookit may request a copy of the approved protocol at the time a study is submitted to run on Lookit.
+Lookit may request a copy of the approved protocol at the time a study is submitted to run on Lookit. (In general we don't - we aren't looking to get into that much paperwork. This is mostly if we have any concerns or you're getting permission to do something unusual.)
+
+# Responsibilities of researchers
+
+* Everyone: Protect your OSF account credentials. **You are responsible for any access to participant data on Lookit via your account.** You should choose a strong password, change it regularly, and never share it. (Share access by adding another researcher to your Lab - not by sharing a lab account password.)
+* PIs: 
+   * You are responsible for the actions of anyone who's conducting research on Lookit under your access agreement. Ensure that anyone added to your Lab on Lookit understands any rules in the Terms of Use that apply to what they'll be doing. (E.g., make sure an RA tasked with approving consent and contacting families with compensation understands when it's ok to withhold compensation, when to approve/reject consent, etc. Make sure someone helping with analysis understands which fields must be omitted from published data.) You may choose to have each new person read the full terms and take the quiz, or may create your own training materials based on the tasks they'll actually be doing. 
+   * Ensure that people who are no longer in your lab are removed from your Lab promptly. 
+* Study admins/managers: 
+   * Assign minimal appropriate roles for each person who needs access to your study. [Link to docs about new permission structure to come.](https://github.com/lookit/lookit-api/issues/140)
+   * Ensure that anyone with access to participant data for this Study is listed on the appropriate IRB protocol. Promptly remove permissions for anyone who is removed from the IRB.
+   
 
 # Privacy policy
 
@@ -53,14 +64,3 @@ GCP (data storage, databases; temporary data storage, video (.zip downloads); pl
 Pipe (video streaming; no copies stored): https://addpipe.com/gdpr
 
 Sentry (error reporting; no identifiable information): https://sentry.io/security/#hipaa-and-hitech
-
-# Current status of institutional agreements
-
-* American University - signed
-* Stanford - signed
-* Yeshiva - signed
-* MIT - does not require institutionally-signed agreement
-* Toronto - in progress?
-* Goldsmiths London - signed, including GDPR agreement
-* BC - approved?, awaiting signed copy
-* UCSD - approved?, awaiting signed copy
