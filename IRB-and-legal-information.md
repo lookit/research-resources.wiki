@@ -44,11 +44,12 @@ Lookit may request a copy of the approved protocol at the time a study is submit
 
 * Everyone: Protect your OSF account credentials. **You are responsible for any access to participant data on Lookit via your account.** You should choose a strong password, change it regularly, and never share it. (Share access by adding another researcher to your Lab - not by sharing a lab account password.)
 * PIs: 
-   * You are responsible for the actions of anyone who's conducting research on Lookit under your access agreement. Ensure that anyone added to your Lab on Lookit understands any rules in the Terms of Use that apply to what they'll be doing. (E.g., make sure an RA tasked with approving consent and contacting families with compensation understands when it's ok to withhold compensation, when to approve/reject consent, etc. Make sure someone helping with analysis understands which fields must be omitted from published data.) You may choose to have each new person read the full terms and take the quiz, or may create your own training materials based on the tasks they'll actually be doing. 
+   * You are responsible for the actions of anyone who's conducting research on Lookit under your access agreement. Ensure that anyone added to your Lab on Lookit understands any rules in the Terms of Use that apply to what they'll be doing. (E.g., make sure an RA tasked with approving consent and contacting families with compensation understands when it's ok to withhold compensation, when to approve/reject consent, etc. Make sure someone helping with analysis understands which fields must be omitted from published data.) You may choose to create your own training materials based on the tasks they'll actually be doing - please share these if so!
    * Ensure that people who are no longer in your lab are removed from your Lab promptly. 
-* Study admins/managers: 
+* Study admins: 
+   * Ensure you have current IRB approval for your study before beginning ANY data collection on Lookit. Promptly pause the study if approval lapses.
+   * Ensure that anyone with access to participant data for this study is listed on the appropriate IRB protocol. Promptly remove permissions for anyone who is removed from the IRB.
    * Assign minimal appropriate roles for each person who needs access to your study. [Link to docs about new permission structure to come.](https://github.com/lookit/lookit-api/issues/140)
-   * Ensure that anyone with access to participant data for this Study is listed on the appropriate IRB protocol. Promptly remove permissions for anyone who is removed from the IRB.
    
 
 # Privacy policy
