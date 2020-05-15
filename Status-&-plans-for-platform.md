@@ -1,6 +1,6 @@
 # Current status
 
-We are currently only hosting a limited number of collaborations solicited in the service of current priorities (e.g., due to funding arrangements or recruitment potential). However, interested researchers are encouraged to get their studies ready following the directions at [UPDATED: Preparing your study for Lookit](https://github.com/lookit/research-resources/wiki/UPDATED:-Preparing-your-study-for-Lookit).
+We are currently only hosting a limited number of collaborations solicited in the service of current priorities (e.g., due to funding arrangements or recruitment potential). However, interested researchers are encouraged to get their studies ready following the directions at [Preparing your study for Lookit](https://github.com/lookit/research-resources/wiki/Preparing-your-study-for-Lookit).
 
 Our goal is to get the system up and running for everyone as soon as possible, which unfortunately means not dedicating too much time to helping run individual studies while we finish preparing for launch.
 
