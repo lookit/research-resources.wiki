@@ -40,7 +40,7 @@ If you come across a video where you think a parent meant to consent to particip
 >  
 > Unfortunately, we don't have a video recording of you saying you agree to participate - we suspect it may not have been clear that you needed to read that out loud. If it's okay for us to view your videos and use the data, could you respond with "Yes, I am this child's parent or legal guardian and we both agreed to participate in this study"? Thanks again, and I'm very sorry for the extra hassle!
 >  
-> If you did NOT mean to consent to participate in the study, no action is required.
+> If you did NOT mean to consent to participate in the study, no action is required. You can ignore this email and we will not use your data.
 
 ## Sending child-related data to families
 
@@ -48,4 +48,6 @@ Parents are able to review their study video in the Lookit interface. If you wou
 
 ## If a parent requests video deleted, or you need to delete video for any other reason
 
-Please contact Lookit - this is very doable. Essentially we'll need the session ID and can then delete the appropriate video records (by searching for that session ID on the admin interface) as well as the actual videos (by searching for the session ID in the S3 bucket). If a parent invokes GDPR, please contact Lookit (complying is straightforward but we'll consult with OGC).
+Please contact Lookit - this is very doable. Essentially you'll just need to give us the session ID and we can then delete the appropriate video records (by searching for that session ID on the admin interface) as well as the actual videos (by searching for the session ID in the S3 bucket). 
+
+If a parent invokes GDPR specifically in their request, again please contact Lookit (complying is straightforward but we'll notify OGC).
