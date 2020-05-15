@@ -1,3 +1,9 @@
+## Current status
+
+We are currently only hosting a limited number of collaborative studies from beta testers, which were solicited in the service of current priorities (e.g., due to funding arrangements or recruitment potential). However, interested researchers are encouraged to get their studies ready following the directions at [Preparing your study for Lookit](https://github.com/lookit/research-resources/wiki/Preparing-your-study-for-Lookit).
+
+Our goal is to get the system up and running for everyone as soon as possible, which unfortunately means not dedicating too much time to helping run individual studies while we finish preparing for launch.
+
 ## Online testing during COVID-19 pandemic (from email to CDS listserv, 3/2020)
 
 A lot of us right now are figuring out how to continue our research given the need for social distancing.  I've recently heard from a number of groups interested in exploring online testing as an alternative to working with children in person. 
