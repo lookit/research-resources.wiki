@@ -1,6 +1,6 @@
 Welcome to the research-resources wiki for Lookit! Below is a collection of links and resources that may be of general use; for more details on particular topics see the sidebar links.
 
-## I'm a researcher interested in using Lookit! What should I know / how do I stay in the loop?
+## I'm a researcher interested in using Lookit! How do I get started?
 * Check out our March 2020 [APS Observer article](https://www.psychologicalscience.org/observer/kids-in-their-comfort-zones) which describes the current status of Lookit and how you can get your study ready! For more detail about what getting your study ready involves, see [UPDATED: Preparing your study for Lookit](https://github.com/lookit/research-resources/wiki/UPDATED:-Preparing-your-study-for-Lookit).
 * [Join the Lookit Slack workspace](https://forms.gle/WVapAncBwRPR7pLX9) **This is our primary channel for communication** about new features, current status, etc. and has a lot of participating researchers (about 170 at last count)! This is where you should go first to ask a question you can't find addressed here or in the docs, because current users may be able to help you. PLEASE NOTE that we just migrated to MIT Enterprise Slack and are working on getting a proper automatic invite link set up; for now you can fill out the form to get an invite.
 * Join the [Lookit-research email list](http://mailman.mit.edu/mailman/listinfo/lookit-research) for occasional (2-4x/year) progress updates.
@@ -9,13 +9,13 @@ Welcome to the research-resources wiki for Lookit! Below is a collection of link
 
 ## Documentation: 
 
-* http://lookit.readthedocs.io/ - using Lookit, designing studies, local development, etc. Anything technical or that depends on the codebase should be there, info about project status / recruitment / etc. should be here.
-* http://lookit.github.io/ember-lookit-frameplayer/ - using specific frames (automatically generated yuidoc docs based on the frame code in ember-lookit-frameplayer)
-* Development planning - known issues, planned features, & scheduling: see https://github.com/orgs/lookit/projects 
+* http://lookit.readthedocs.io/ - how to use Lookit, set up your study, how to contribute to development.
+* http://lookit.github.io/ember-lookit-frameplayer/ - the specific experimental components available to use in studies. 
+* https://github.com/orgs/lookit/projects - software development planning: known issues, planned features, scheduling.
 
 ## Codebase:
 
-All Lookit code is open-source (MIT License) and publicly available. It will stay that way.
+All Lookit code is open-source (MIT License - this is a liberal open-source license, not related to us being at MIT) and publicly available. It will stay that way.
 
 * https://github.com/lookit/ember-lookit-frameplayer 
 * https://github.com/lookit/lookit-api
