@@ -2,6 +2,21 @@
 
 This is an archive of the progress updates that go out to the lookit-research list, for reference. Links and pictures may be lost.
 
+# May 2020 [Slack announcement]
+
+Quick update on launch timing, since we understand folks are eager to start testing!
+
+The good news is that despite recent challenges, we’re still shooting for a launch within the next few months.
+
+Here’s what’s left -
+
+* We’ve hired an outside security firm to do penetration testing & static code analysis before we open up the production server for you to run your studies. They’ll be wrapping up next week - so by the end of the month we’ll have an updated launch date. The amount of remediation we’ll need to take on is the big unknown for timing; if all goes smoothly and they don’t have any surprises to report, we’d be looking at about June 15th.
+* In parallel, there are two mid-size site-wide features we’re working on that need to happen prior to launch - one is a restructuring of permissions & setup of Labs to allow research groups to independently manage adding people (details here), another is setting up announcement emails (details here).
+* I’m still adding some frames (details here) and dealing with a handful of other changes.
+Please watch for an announcement by the end of the month with a more solid date!
+
+Lastly, thank you all SO MUCH for your patience and support. This is a delightful community, and your thank-yous and understanding have meant a lot to me personally. To be honest, it’s been a bit of a hard transition to working at home with three kids - especially since it feels like I ought to be working all the time to get tools up and running for the field. Although Lookit was obviously relatively well-positioned to continue during a pandemic, it’s been a challenge to handle the surge in interest in addition to continuing with our planned development path. It’s just the two of us here, and MIT’s hiring freeze means we can’t easily change that. So if you’re eager to get started, please check out the list of ways to get more involved here.
+
 # Winter 2020
 
 Happy St. Patrick's Day, Lookit friends! 
