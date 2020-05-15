@@ -15,3 +15,114 @@ Lower barriers to conducting and participating in rigorous, reproducible develop
 * Recruiting a representative participant pool
 * Respecting participants’ time and parents as partners in discovery
 * Enabling non-traditional developmental researchers and supporting work that benefits children or families
+
+
+# Proposed staff roles
+
+Eventually, we envision the Lookit team consisting of approximately the following people: 
+
+* Study coordinator – “scientific tech support”	
+   * Provides technical support to researchers using the Lookit platform, including implementation of new experimental frames as needed to enable researchers’ intended study protocols.
+   * Designing training materials, running training sessions, & maintaining documentation for researchers using the platform.
+   * Advising researchers on experimental design and appropriate adaptations for online presentation; helping researchers write JSON schemas using existing frames.
+   * Implementation of custom frames or other functionality as needed.
+   * Monitoring technical issues that arise with existing studies and implementing or reporting the need for fixes.
+   * Evaluation of data quality and identification of strategies for improvement.
+   * Review of (re)submitted studies and to approve or send feedback (e.g., checking consent forms, making sure sufficient and appropriate instructions & debriefing provided).
+   * Requirements: Basic front-end web development & experience working with shared codebase; strong experimental design background; some experience with kids. Probably PhD level, or invest time in training; rotating postdoc position would work well. With two, could specialize somewhat science vs. dev but my experience is they are surprisingly hard to disentangle.
+					
+* Family outreach
+   * Outreach to print and online media outlets
+   * Maintenance of an active social media presence
+   * Communication with parents who contact Lookit; talking with families to understand their experiences and motivations for participating; and supporting researchers in designing studies to be fun and appealing for families. (Possibly: managing phone support for families, or setting up live chat). Possibly coordinating a parent ambassador program.
+   * Identifying ways to reach families potentially interested in participating, including special populations. Selecting and implementing advertising strategies, including e.g. optimizing terms on Google AdWords. Evaluating the effectiveness of various approaches.
+   * Tracking and coordinating recruitment efforts across labs to leverage existing recruitment pathways; maintaining materials (e.g. flyers) for labs to use for sitewide recruitment.
+   * Managing inventory of rewards available to participants, and monitoring success of point system.
+   * Identifying and designing ways to support parent engagement, including e.g. quick feedback
+   * Identifying potential business partnerships
+   * Requirements: Marketing experience, work or marketing experience with families.		
+					
+* Research coordinator
+   * Designing training materials & maintaining documentation
+   * Running training sessions
+   * Assign studies to study coordinators, provide support as needed (direct work on study coordination as time allows)
+   * Presenting at conferences (?)
+   * Contacting potentially interested labs, soliciting studies we would be particularly interested in hosting
+   * Designing policies / goals for research conducted on site (e.g., ways to encourage preregistration)		
+   * Addressing questions about data quality, yield, recruitment, etc. with data 
+   * Review/approve submitted studies (?)
+   * Requirements: Developmental psych background / strong experimental design/interpretation skills, some programming, communication. PhD level. 
+
+* Operations/manager			
+   * Hiring, training, and supervising staff
+   * Establishing & monitoring high-level goals, setting priorities for web development
+   * Fundraising, budgeting
+   * Designing fee structure for use of platform; handling payment, contracts with labs (?)
+   * Presenting at conferences (?)
+   * IRB coordination (e.g., putting together example protocols, writing protocol at MIT, talking with other institutions’ IRBs)
+   * Requirements: Psych/related background, business/management experience, lab manager experience helpful
+
+* OR: Lab manager (Idea here is that manager / research coordinator jobs would be combined into one general ‘director’ position, but with administrative support.)
+   * Hiring & training undergraduate RAs as needed
+   * Fundraising support, budgeting
+   * Handling payment & contracts with labs
+   * IRB coordination (e.g., supporting researchers from other institutions in seeking approval; maintaining written references; communication with MIT IRB as needed for changes and where specific study protocols require review)
+   * Routine parent communication
+   * Support for payment, budgeting, grant admin/applications as needed
+   * Requirements: BS/BA in related field, research or ideally lab manager experience helpful
+
+* Software developer
+   * New feature development (~1.5 dev years planned)
+   * Maintenance (~.5/yr)		
+
+# Funding - grants for initial investment
+
+See [working draft budget](https://docs.google.com/spreadsheets/d/1z2D_WXIkrvjQ7INd6wiZ4uNK-Gg7SmdS_VZZ8-tWm_Q/edit?usp=sharing), may need to request access. 
+
+Existing/committed: 
+* [previous] gift to ECCL from Jeff Halis
+* [previous] Reaching Every Reader (Harvard/MIT initiative, via CZI)
+* NSF Developmental Sciences, 9/18 - 8/21
+* DARPA MCS project
+* MIT QI - gift from Siegel Fdn (?)
+* MIT QI Bridge in-kind support for automated gaze tracking
+
+Submitted: 
+* [not funded] J-WEL (MIT internal), 3/18
+* [not funded] Jacobs Foundation Research Fellowship Program
+* [not funded] MITili, 6/18	
+* [not funded] Spencer Fdn
+* [not funded] NSF grant for math game RCT, with Liz/Esther
+
+Leads/potential submissions/collaborations:
+* Simons Foundation - SPARK collaboration
+* NSF [Cyberinfrastructure Centers of Excellence](https://www.nsf.gov/funding/pgm_summ.jsp?pims_id=505744)
+* [Advancing informal STEM Learning](https://www.nsf.gov/pubs/2017/nsf17573/nsf17573.htm)
+* [Methodology, Measurement, Statistics (January/August)](https://www.nsf.gov/pubs/2014/nsf14574/nsf14574.htm)
+* [Integrative Strategies for Understanding Neural and Cognitive Systems](https://www.nsf.gov/pubs/2018/nsf18533/nsf18533.htm)
+* Overdeck conversation; Grant Fdn; Eric Schmidt Foundation
+
+# Steady-state funding
+
+At steady state, we will need funding for software maintenance and staffing. Potential ongoing income sources:
+
+* Fees collected from researchers using the platform after an initial period of free use (with plenty of warning). For budgeting purposes, I’ve focused on a fee-for-service model as an income source, as it’s the most straightforward to reason about. The idea is that instead of getting grants to run Lookit as a method, indefinitely, funding for the individual projects that use Lookit would cover the costs of the method - analogous to paying for scanner time, or paying RAs to spend time calling from a database. As shown in the budget spreadsheet, I think that reasonable fees can probably (but not definitely) cover our costs. We’d need to charge between $500-1000/month/study to break even. (Per study per month is an approximation to actual pricing structure.) This would be considered high within most developmental labs, despite being cheaper than the corresponding in-person labor, and would prohibit many labs from using it. Labs I’ve talked with informally dislike the idea of directly paying for “support” when starting a new study or using Lookit for the first time, although that would more accurately reflect the structure of our costs. (Psychologically) relevant comparisons: 
+   * Running a study for 6 months at $500/month = $3000 = hiring an undergrad for 6 weeks during the summer. (Many labs use “volunteer” undergrad labor, though; regardless of whether that’s ethical, we can’t compete.)
+   * Cost to run a child in an in-person lab, compared to on Lookit (once recruitment is faster online)
+   * Hosting & services to set up an instance themselves (assuming skilled developer time is free...): e.g., using Pipe (200/mo), Amazon S3 for storage (~50/mo), hosting (~150/mo). 
+This could be set up as a “balance sheet” cost object at MIT; we would need to work with legal counsel (Contracts) to work out language and any other considerations. MIT has an short I-Corps course that would also provide some support on “market research.”
+
+* Continue to write grants, e.g. for specific feature development of use to a particular study, to defray overall costs of development (so that ongoing development doesn’t have to be covered by all users), and/or ongoing partnership with another institution
+
+* Corporate use. *In principle*, opening up some uses of the platform or data to carefully-selected companies could benefit both the project and the public. Academic researchers aren’t the only ones doing research that could potentially benefit children and families, although they are more likely to be interested in publishing their results and less likely to profit from them. Rather than excluding companies from using Lookit altogether, I think it makes sense to (eventually) build a set of criteria that determine independently (a) whether research can be conducted using Lookit at all, (b) whether it can be posted to the Lookit studies page, and (c) what rate the researcher should pay. A few examples of potential models:
+Companies can pay at a higher rate to run “non-discoverable” studies (not shown on the Lookit studies page) simply to use the setup. They recruit participants on their own using their customer lists. Due to the company’s use of Lookit to run their study, these participants are now registered on Lookit and may also want to participate in other (academic) studies!
+Companies can pay at a higher rate to run basic “focus group” studies of products we approve with families on Lookit who have actively opted in to hear about such opportunities. (E.g., “Would this font we’re considering for our books be helpful to children with dyslexia?”) The company is in this case paying in part for access to that subset of our userbase, so we’d want to be careful to vet products they were testing. We’d also want to be very transparent to parents about how this works. However, as a parent, I can imagine being happy to have the opportunity to...
+   * Choose to allow Lookit to “sell” the ability to contact me, in effect making a donation to the project, AND
+   * Earn some points on Lookit, AND
+   * Receive a free sample product in the mail for my child and let a company know about my experience trying it out
+
+# Advisory board
+
+As the project grows, we may gather a small advisory board of people who want to help ensure Lookit’s success. Board members would provide input on priorities, strategies, and policies, as well as (ideally) assuming some responsibility for fundraising. We plan not to do this immediately in order to reserve time for the work described above, as moving from informal advisors to a more formal structure will require some management, spelling out expectations and authority, etc. 
+
+An advisory board might include members with experience in or who can advise on: marketing or online work with families; large-scale online behavioral experiments; software engineering and selection/management of contractors; legal issues around data sharing; working within a university structure; improving reproducibility in psychology; developmental psychology methodology; educational research; early childhood policy; work with clinical populations. 
