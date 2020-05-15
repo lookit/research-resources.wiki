@@ -7,6 +7,12 @@ Welcome to the research-resources wiki for Lookit! Below is a collection of link
 * Feel free to fill out the [survey](https://goo.gl/forms/cGpQNPHXSsZmc75W2) collecting info about what people would do with Lookit
 * If you want to get more involved, check out the [list of ways to help](https://github.com/lookit/research-resources/wiki/How-you-can-help)!
 
+## Current status
+
+We are currently only hosting a limited number of collaborative studies from beta testers, which were solicited in the service of current priorities (e.g., due to funding arrangements or recruitment potential). However, interested researchers are encouraged to get their studies ready following the directions at [Preparing your study for Lookit](https://github.com/lookit/research-resources/wiki/Preparing-your-study-for-Lookit).
+
+Our goal is to get the system up and running for everyone as soon as possible, which unfortunately means not dedicating too much time to helping run individual studies while we finish preparing for launch.
+
 ## Documentation: 
 
 * http://lookit.readthedocs.io/ - how to use Lookit, set up your study, how to contribute to development.
