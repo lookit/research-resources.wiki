@@ -1,22 +1,3 @@
-# Current status
-
-We are currently only hosting a limited number of collaborations solicited in the service of current priorities (e.g., due to funding arrangements or recruitment potential). However, interested researchers are encouraged to get their studies ready following the directions at [Preparing your study for Lookit](https://github.com/lookit/research-resources/wiki/Preparing-your-study-for-Lookit).
-
-Our goal is to get the system up and running for everyone as soon as possible, which unfortunately means not dedicating too much time to helping run individual studies while we finish preparing for launch.
-
-Current & committed studies:
-
-* Shape perception- 7-month-olds’ sensitivity to angle changes in triangles, preferential looking - finished collecting data (Molly Dillon, Liz Spelke)
-* Judgments of politeness of utterances in preschoolers - verbal responses - finished collecting data (Erica Yoon, Mike Frank)
-* Ingroup/outgroup behavior expectations - preschoolers, verbal responses - collecting data (Lisa Chalik, Yarrow Dunham)
-* Longitudinal study of intuitive physics judgements & individual variation in preferential looking - currently collecting data. (Junyi Chu, Melissa Kline, Liz Spelke, Kim Scott)
-* Impact of verbal labels on infant category formation - infants/toddlers, preferential looking - collecting data (Bria Long, Mike Frank)
-* Baby laughter - collecting data (Caspar Addyman)
-* Intermodal matching - collecting data (Halie Olson, Rebecca Saxe)
-* Neonatal imitation of parent facial expression - piloting (Laurie Bayet)
-* Action planning in autism (Pawan Sinha) - in preparation
-* Approximate number system acuity in deaf & hard of hearing children (Stacee Stantos) - in preparation
-
 # Proposed staff roles
 Eventually, we envision the Lookit team consisting of approximately the following people: 
 
