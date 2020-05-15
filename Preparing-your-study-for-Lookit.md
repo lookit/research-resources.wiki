@@ -1,6 +1,4 @@
-## Online testing during COVID-19 pandemic
-
-[This is from a letter sent to the CDS listserv in March 2020.]
+## Online testing during COVID-19 pandemic (from email to CDS listserv, 3/2020)
 
 A lot of us right now are figuring out how to continue our research given the need for social distancing.  I've recently heard from a number of groups interested in exploring online testing as an alternative to working with children in person. 
 
