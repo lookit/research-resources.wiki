@@ -6,6 +6,14 @@ We'll respond to whatever you call us*, this is just for folks writing up result
 
 *Maybe not LooKit, that sounds like a different thing.
 
+## Who is the institutional agreement with?
+
+MIT
+
+## Who should I list as a contact in case our contracts/sponsored programs/legal/etc. office has questions?
+
+Kim Scott, lookit@mit.edu
+
 ## Most of my participants don't speak English. Can I test in another language?
 
 Short answer: Yes, but.
