@@ -19,8 +19,8 @@ Our goal is to get the system up and running for everyone as soon as possible, w
 
 ## Documentation: 
 
-* http://lookit.readthedocs.io/ - how to use Lookit, set up your study, how to contribute to development.
-* http://lookit.github.io/ember-lookit-frameplayer/ - the specific experimental components available to use in studies. 
+* https://lookit.readthedocs.io/ - how to use Lookit, set up your study, how to contribute to development.
+* https://lookit.github.io/lookit-frameplayer-docs/ - the specific experimental components available to use in studies. 
 * https://github.com/orgs/lookit/projects - software development planning: known issues, planned features, scheduling.
 
 ## Codebase:
