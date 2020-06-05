@@ -42,7 +42,9 @@ Lookit may request a copy of the approved protocol at the time a study is submit
 
 # Responsibilities of researchers
 
-* Everyone: Protect your OSF account credentials. **You are responsible for any access to participant data on Lookit via your account.** You should choose a strong password, change it regularly, and never share it. (Share access by adding another researcher to your Lab - not by sharing a lab account password.)
+* Everyone: 
+   * Protect your OSF account credentials. **You are responsible for any access to participant data on Lookit via your account.** You should choose a strong password, change it regularly, and never share it. (Share access by adding another researcher to your Lab - not by sharing a lab account password.) We recommend that you set up 2FA on your OSF account.
+   * Promptly report any breach or potential breach of participant information that you become aware of, both to Lookit and to your local institution.
 * PIs: 
    * You are responsible for the actions of anyone who's conducting research on Lookit under your access agreement. Ensure that anyone added to your Lab on Lookit understands any rules in the Terms of Use that apply to what they'll be doing. (E.g., make sure an RA tasked with approving consent and contacting families with compensation understands when it's ok to withhold compensation, when to approve/reject consent, etc. Make sure someone helping with analysis understands which fields must be omitted from published data.) You may choose to create your own training materials based on the tasks they'll actually be doing - please share these if so!
    * Ensure that people who are no longer in your lab are removed from your Lab promptly. 
