@@ -8,19 +8,23 @@ Currently Lookit is run by two people working at home during a pandemic. One of 
 
 ### 1. Peer-to-peer support
 
-We need everyone who goes through the tutorial to:
+We ask that everyone who goes through the tutorial:
 
 1. Work on improving a section that was confusing to you. Early on in the tutorial, you'll learn how to make a "PR" to the docs - you can suggest edits that will get incorporated for other folks right away!
 
 2. Help to answer questions from OTHER researchers in the Slack workspace. A rough rule of thumb is to try to participate in helping with about two times as many questions as you posted, or at least two questions. You may want to set aside a few "shifts" to monitor for questions that you might be able to answer, and respond promptly during those times.
 
-### 2. Funding
+### 2. Provide peer feedback on studies
+
+Before submitting a study to Lookit, researchers gather peer feedback (see [Study approval process](https://github.com/lookit/research-resources/wiki/Study-approval-process)). This is a quick and lightweight process, not scientific peer review, but it does a lot to improve the participant experience! As a researcher on Lookit, you will help to review other studies as well as posting your own for feedback.
+
+### 3. Funding
 
 Lookit is free for you to use. However, if you're writing a grant proposal and planning to run a study on Lookit, **please write in a share of our hosting/staffing costs if at all possible.** (Contact Kim if you are developing a budget and need an estimate.) 
 
-### 3. Recruitment
+### 4. Recruitment
 
-Once you start running your study, you will need to actively recruit participants. Yes, there is a shared Lookit participant pool, but we need everyone's combined efforts to build it. 
+Once you start running your study, you will need to actively recruit participants. There's a shared Lookit participant pool, but we need everyone's combined efforts to build it. 
 
 ## If you have programming experience (or employ someone who does)
 
