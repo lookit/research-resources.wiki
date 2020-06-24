@@ -28,7 +28,7 @@ The logistical side: To use Lookit, your lab will need to review the Terms of Us
 
 5. Gather feedback on your study from other Lookit researchers and/or friends with kids: e.g., are the instructions clear? does the debriefing info make sense? Edit and iterate. _[1-2 weeks]_ We've started asking people to do this because otherwise it's possible for me to spend all my time correcting typos :) During this process you may also be exploring ways to advertise your study and recruit participants.
 
-6. Submit your study for approval and start data collection! _[1-2 days to be approved.]_
+6. Submit your study for approval and start data collection! _[1-2 days to be approved, or to receive feedback about anything to revise]_
 
 # Current status
 
