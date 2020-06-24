@@ -32,7 +32,7 @@ The logistical side: To use Lookit, your lab will need to review the Terms of Us
 
 # Current status
 
-We are planning to open the production server up for researchers to post their studies (pending approval) on **June 29th 2020**. The current studies you may see are collaborations with beta testers, which were solicited in the service of current priorities (e.g., due to funding arrangements or recruitment potential). Interested researchers are encouraged to go ahead and get their studies ready following the directions at [Preparing your study](https://github.com/lookit/research-resources/wiki/Preparing-your-study-for-Lookit).
+We are planning to open the production server up for researchers to post their studies (pending approval) on **June 29th 2020**. The current studies you may see are collaborations with our beta testers. Interested researchers are encouraged to go ahead and get their studies ready following the directions above!
 
 # What can I do with Lookit?
 
