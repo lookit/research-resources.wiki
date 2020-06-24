@@ -6,6 +6,12 @@ We'll respond to whatever you call us*, this is just for folks writing up result
 
 *Maybe not LooKit, that sounds like a different thing.
 
+## Does my study need to be approved by MIT's IRB?
+
+Nope! You need ethical approval only from your own institution. You're responsible for getting that, although there is example language here for common elements of Lookit studies.
+
+Separately, your lab and institution will need to sign a one-time institutional agreement with MIT.
+
 ## Who is the institutional agreement with?
 
 MIT
