@@ -10,9 +10,9 @@ If you are currently preparing a study on the staging server, before Lookit's "o
 
 # How it works
 
-0. You get your study working smoothly, the way you want it to, and make any revisions from within-lab feedback.
+1. You get your study working smoothly, the way you want it to, and make any revisions from within-lab feedback.
 
-1. Peer review: You post a preview link for your study on the Lookit Slack and gather some feedback from researchers _outside your group_. This is like showing your study at lab meeting - to a bunch of fresh eyes. They're looking for things like:
+2. Peer review: You post a preview link for your study on the Lookit Slack and gather some feedback from researchers _outside your group_. This is like showing your study at lab meeting - to a bunch of fresh eyes. They're looking for things like:
 
 - Typos
 - Overall flow of the study - are there any abrupt transitions? do they feel like they know what to expect?
@@ -25,6 +25,6 @@ With this feedback you can revise and improve your study, often the instructions
 
 **You should also expect to return the favor and review other labs' studies**, as part of participating in the platform.
 
-2. Lookit review and approval
+3. Lookit review and approval
 
 When your study is ready and you've responded to the peer feedback, you can submit your study for Lookit approval so it can go live. At this point, Lookit staff will also review to make sure it runs smoothly, that there are no security issues introduced by any custom code you're using, etc. (The hope is that at this point, we can do a quick review and approval, and are not solely responsible for proofreading your study ;) ) Lookit approval typically takes 1-2 business days.
