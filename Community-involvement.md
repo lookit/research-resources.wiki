@@ -1,6 +1,4 @@
-# We need your help!
-
-## Really? Why? 
+## We need your help!
 
 Currently Lookit is run by two people working at home during a pandemic. One of those is working at home with three children. We are handling security testing, feature development, bug fixes, routine software maintenance (keeping a web application up-to-date and secure is a job in itself), all of your IRBs' and legal departments' questions, tech support and answering questions and triaging feature requests, writing more documentation, and fundraising/grant-writing in an attempt to have more than two people.
 
