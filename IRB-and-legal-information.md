@@ -8,6 +8,8 @@ In order to use Lookit for data collection, researchers must first sign an [inst
 
 The agreement itself is short and closely based on Databrary's agreement (with permission); the meat is in the [Terms of use](https://lookit.mit.edu/termsofuse/) you are agreeing to. **Researchers should actually read this carefully:** it is real content written by a real person and contains non-obvious information about ethical/privacy issues you may not have encountered in the lab. Note that we do impose standards that may in some cases be more stringent than your own IRB's.
 
+To make sure we're all on the same page, we require that at least one researcher associated with each lab using Lookit complete [this quiz about the Terms of Use](https://forms.gle/Eom9bTERGcc2EcY86).
+
 ### How to get it signed
 
 If you are planning a Lookit study, getting the user agreement signed should be your first step because it takes a highly variable amount of time (record so far is under two weeks, but budgeting six months is sensible). It does not require any customization on your part - you just need to send it off to someone at your institution who's authorized to sign on behalf of the institution or who can figure out who is. 
