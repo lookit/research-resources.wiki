@@ -22,9 +22,9 @@ The logistical side: To use Lookit, your lab will need to review the Terms of Us
 
 2. Figure out the details of how your study will work - how you want to lay things out on the screen, counterbalancing, practice trials, etc. (This step has, in our experience, taken longer than people expect with a study they feel is "almost ready to go.") _[1-2 weeks]_
 
-3. Draft the parent-facing instructions, record any audio and video needed (e.g., verbal instructions, voiceover/questions, demos), collect stimuli images/video/audio. _[1-2 weeks]_
+3. Draft the parent-facing instructions, record any audio and video needed (e.g., verbal instructions, voiceover/questions, demos), collect stimuli images/video/audio. See advice [here in the docs](https://lookit.readthedocs.io/en/develop/researchers-prep-stimuli.html). __[1-2 weeks]_
 
-4. Set up your study on Lookit and get it working just how you want it to! _[3-5 days]_
+4. Set up your study on Lookit and get it working just how you want it to! You'll need to [set each of these fields](https://lookit.readthedocs.io/en/develop/researchers-set-study-fields.html) and write and test your study protocol. _[3-5 days]_
 
 5. Gather feedback on your study from other Lookit researchers and/or friends with kids: e.g., are the instructions clear? does the debriefing info make sense? Edit and iterate. _[1-2 weeks]_ We've started asking people to do this because otherwise it's possible for me to spend all my time correcting typos :) During this process you may also be exploring ways to advertise your study and recruit participants.
 
