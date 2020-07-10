@@ -14,7 +14,7 @@ The logistical side: To use Lookit, your lab will need to review the Terms of Us
 
 3. Edit your IRB protocol to include online testing, or submit a new protocol for your proposed online study. _[1-2 hours to submit, 2-4 weeks to be approved; resources/examples are available on the Lookit wiki.]_
 
-## Scientific/study setup
+## Scientific/study setup (this can be done in parallel!)
 
 0. Explore the [documentation](https://lookit.readthedocs.io) to learn more Lookit and whether it will support what you want to do; if you're not sure, ask on Slack!
 
