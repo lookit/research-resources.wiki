@@ -20,6 +20,10 @@ MIT
 
 Kim Scott, lookit@mit.edu
 
+## Is there an IRB protocol at MIT that covers Lookit staff's use of the data on the platform?
+
+No, because we only use the data for a limited set of purposes that aren't considered human subjects research by MIT. See the [determination letter](https://github.com/lookit/research-resources/blob/master/Legal/MIT%20non%20human%20research%20determination%20letter.pdf) and [corresponding protocol](https://github.com/lookit/research-resources/raw/master/Legal/Standard%20Application%20Lookit%20protocol%20ruled%20non%20human%20subject%20research.doc). 
+
 ## Most of my participants don't speak English. Can I test in another language?
 
 Short answer: Yes, but.
