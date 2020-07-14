@@ -26,4 +26,4 @@ Once you start running your study, you will need to actively recruit participant
 
 ## If you have programming experience (or employ someone who does)
 
-Lookit is an open-source project, but struggles with the problem that relatively few of its primary stakeholders (developmental researchers) feel equipped to contribute to feature development. If you have experience programming in Python, the most helpful way to contribute is to [set up for local development](https://lookit.readthedocs.io/en/develop/developing-frames.html) on the Lookit codebase, take ownership of an issue in the lookit-api repo and make a PR with your implementation (and your unit tests ;) ). 
+Lookit is an open-source project, but struggles with the problem that relatively few of its primary stakeholders (developmental researchers) feel equipped to contribute to feature development. If you have experience programming in Python, the most helpful way to contribute is to [set up for local development](https://lookit.readthedocs.io/en/develop/frame-dev.html) on the Lookit codebase, take ownership of an issue in the lookit-api repo and make a PR with your implementation (and your unit tests ;) ). 
