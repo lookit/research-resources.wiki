@@ -28,9 +28,13 @@ In general, you do NOT need to have an IRB protocol to use Lookit in progress or
 
 The one exception to this process is that researchers at MIT, completing studies approved by MIT's IRB, do not require the signature of an MIT authorized signer. However, the MIT PI still needs to sign and return the agreement.
 
+### If your institution requires changes
+
+We have generally been able to accommodate requests for minor changes to the agreement as required by universities' legal departments, including accepting UK ethics committee approval in addition to "US-equivalent" IRBs. If it looks like some clause would be a deal-breaker for your institution, please get in touch with Kim Scott (kimscott) and general counsel lawyer Jason Baletsa (jbaletsa) at mit.edu for advice. 
+
 ### Sending it to Lookit
 
-Once you have the user agreement signed by the PI and institution's authorized signer (if applicable), you must:
+Once you have the user agreement signed by the PI and institution's authorized signer, please:
 - Complete [this quick quiz about the Terms of Use](https://forms.gle/Eom9bTERGcc2EcY86)
 - Send the PDF of the signed agreement to lookit@mit.edu, noting that you have also completed the quiz
 
@@ -40,7 +44,7 @@ A researcher using Lookit applies to their own institution's IRB for approval. E
 
 You can find resources for writing your IRB protocol in this repo under [Legal](https://github.com/lookit/research-resources/tree/master/Legal). In addition to giving an overview of how data collection on Lookit works and what protections are included for participant data, you will likely need to apply for a waiver of the usual requirement to collect written consent from participants so that you can rely on videorecorded statements. (The statements parents make on Lookit are better evidence of true informed consent than commonly-approved checkboxes for online studies, and so far this has not been an issue.) Examples of approved protocols from other institutions are available upon request.
 
-Lookit may request a copy of the approved protocol at the time a study is submitted to run on Lookit. (In general we don't - we aren't looking to get into that much paperwork. This is mostly if we have any concerns or you're getting permission to do something unusual.)
+Lookit *may* request a copy of the approved protocol at the time a study is submitted to run on Lookit. (In general we don't - we aren't looking to get into that much paperwork. This is mostly if we have any concerns or you're getting permission to do something unusual.)
 
 # Responsibilities of researchers
 
