@@ -6,21 +6,23 @@ Here are some of the features and advantages researchers using Lookit benefit fr
 
    * A time-tested approach to consenting families online that has been approved by review boards at 10+ institutions.
 
+![participant consent view screenshot](https://github.com/lookit/research-resources/raw/master/wiki_images/consent_screenshot.png)
+
    * A common interface for participants that minimizes friction when participating in studies from a variety of research groups.
 
    * Access to a shared userbase of families with young children. Families are drawn by the variety of studies available, and recruitment for other studies benefits yours as well. Stored child and demographic data become available to you when a child participates in your study.
 
 * Community and documentation: 
 
-   * Extensive and actively maintained documentation for the [platform](https://lookit.readthedocs.io/en/develop/) and [experiment runner](https://lookit.github.io/lookit-frameplayer-docs/classes/Exp-lookit-change-detection.html), including a step-by-step tutorial to get started.
+   * Active research user community and responsive technical support.
 
    * 100% open source, forever: all of the source code that Lookit uses is publicly available; you are free to extend and use it for your own purposes.
 
    * Free to use. (We do ask that you include a line item towards development costs *if* writing a grant proposal to support your research on Lookit.)
 
-   * Active research user community and responsive technical support.
+   * Extensive and actively maintained documentation for the [platform](https://lookit.readthedocs.io/en/develop/) and [experiment runner](https://lookit.github.io/lookit-frameplayer-docs/classes/Exp-lookit-change-detection.html), including a step-by-step tutorial to get started.
 
-   * Community review and feedback on studies prior to data collection, to improve data quality and ensure a high standard of family-friendly design that benefits all users.
+   * [Community review and feedback](https://github.com/lookit/research-resources/wiki/Study-approval-process) on studies prior to data collection, to improve data quality and ensure a high standard of family-friendly design that benefits all users.
 
 * Secure data transmission and storage. Lookit takes security seriously; we've recently completed an outside security risk assessment and stay up to date on security patches as vulnerabilities are discovered in common libraries.
 
@@ -28,13 +30,18 @@ Here are some of the features and advantages researchers using Lookit benefit fr
 
    * Built-in consent video management: review consent videos in the web browser and confirm that the parent provided informed consent to participate. Information about this confirmation is stored on the Lookit server and only data from sessions with confirmed consent are available for viewing or download. 
 
+![consent manager screenshot](https://github.com/lookit/research-resources/raw/master/wiki_images/consent_manager.png)
+
    * Convenient data downloads, thoughtfully designed to protect participant data while maximizing potential for reuse and sharing. 
       * Data dictionaries are provided for all CSV downloads to make it easy to share anonymized raw data upon publication. 
       * Collect information in a standard format about what uses of video are ok with parents, and whether video can be shared on Databrary.
       * Choose whether to download participant birthdates, exact ages, or (by default) rounded ages. 
       * Data from sessions where consent has not been confirmed, and video from sessions where the parent withdrew video, is automatically unavailable for viewing or download.
 
-   * Set study eligibility criteria based on age, gestational age, gender, languages spoken, and other characteristics.
+![all responses view screenshot](https://github.com/lookit/research-resources/raw/master/wiki_images/all_responses.png)
+
+
+   * Set [study eligibility criteria](https://lookit.readthedocs.io/en/develop/researchers-set-study-fields.html#participant-eligibility-description) based on age, gestational age, gender, languages spoken, and other characteristics.
 
    * Contact participants to invite them to another session of a longitudinal study, provide compensation, or ask clarifying questions. Email records for each study are accessible on Lookit and you can download them for your records.
 
@@ -42,25 +49,35 @@ Here are some of the features and advantages researchers using Lookit benefit fr
 
    * Start and stop data collection at any time.
 
-   * Provide feedback to parents on study sessions.
+![study status change screenshot](https://github.com/lookit/research-resources/raw/master/wiki_images/study_start.png)
+
+   * Provide [feedback](https://lookit.readthedocs.io/en/develop/researchers-experiment-data.html?highlight=feedback#leaving-feedback) to parents on study sessions.
 
    * Preview exactly how your study will work ahead of starting data collection, including collecting sample data so you can set up analysis workflows ahead of time. You control which researchers can preview your study, and can share it by link with all Lookit researchers to get feedback if you choose.
 
    * Create your own lab on Lookit to share studies among your lab members. Easily collaborate on studies with fine-grained permission roles for individual studies.
 
-   * Unlisted studies allow you to invite only specific families (e.g., in-lab participants or members of a registry) to participate based on a unique study link.
+![researcher permission management screenshot](https://github.com/lookit/research-resources/raw/master/wiki_images/editing_researcher_permissions.png)
+
+   * [Unlisted studies](https://lookit.readthedocs.io/en/develop/researchers-set-study-fields.html?highlight=non-discoverable#discoverable) allow you to invite only specific families (e.g., in-lab participants or members of a registry) to participate based on a unique study link.
 
    * Studies are deployed in their own containers, using a snapshot of the experiment runner codebase. Updates to the code never affect how your existing study works unless you choose to update!
 
 * Experiment runner custom-designed to support developmental research designs (although we're also interested in supporting other experiment building systems you may be familiar with!):
 
-   * Growing library of built-in components for common developmental measures and pages - e.g., looking time and preferential looking trials, change detection trials, parent-controlled observation videos, surveys, video consent and assent
+   * Growing library of [built-in components](https://lookit.github.io/lookit-frameplayer-docs/) for common developmental measures and pages - e.g., looking time and preferential looking trials, change detection trials, parent-controlled observation videos, surveys, video consent and assent
 
-   * Extendable for your custom games and measures; just fork the repo on GitHub, add your own frames, and tell Lookit to use your version of the code to run your study
+   * [Specify protocol](https://lookit.readthedocs.io/en/develop/researchers-create-experiment.html) using readable JSON text format, no programming required
+
+![JSON editor screenshot](https://github.com/lookit/research-resources/raw/master/wiki_images/json_editor.png)
+
+   * [Extendable for your custom games and measures](https://lookit.readthedocs.io/en/develop/frame-dev.html); just fork the repo on GitHub, add your own frames, and tell Lookit to use your version of the code to run your study
 
    * Flexibly collect video during studies, as well as event timing data relative to the video stream. Video clips are associated with the study session and are available to download and view directly from Lookit. Researchers have coded gaze measures (looking time, preferential looking) as well as verbal responses and parent interaction from webcam video.
 
-   * Randomize condition assignment and counterbalancing, permute trial or task order, personalize text or stimuli based on child characteristics, add conditional logic, and more. 
+![video download screenshot](https://github.com/lookit/research-resources/raw/master/wiki_images/download_videos.png)
+
+   * [Randomize condition assignment and counterbalancing](https://lookit.readthedocs.io/en/develop/researchers-condition-assignment.html), permute trial or task order, personalize text or stimuli based on child characteristics, add conditional logic, and more. 
 
 # Limitations
 
