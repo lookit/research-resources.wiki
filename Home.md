@@ -1,6 +1,8 @@
 # I'm a researcher interested in using Lookit to run my own developmental studies! How do I get started?
 
-First off, please [join the Lookit Slack workspace](https://forms.gle/WVapAncBwRPR7pLX9) **This is our primary channel for communication** about new features, current status, etc. and has a lot of participating researchers (about 250 at last count)! This is where you should go first to ask a question you can't find addressed here or in the docs, because current users may be able to help you.
+First off, please [join the Lookit Slack workspace](https://forms.gle/WVapAncBwRPR7pLX9).
+
+**This is our primary channel for communication** about new features, current status, etc. and has a lot of participating researchers. (Over 300 at last count!) This is where you should go first to ask a question you can't find addressed here or in the docs; current users may be able to help you.
 
 Here's an overview of what's involved in running your study on Lookit...
 
@@ -18,25 +20,21 @@ The logistical side: To use Lookit, your lab will need to review the Terms of Us
 
 0. Explore the [documentation](https://lookit.readthedocs.io) to learn more Lookit and whether it will support what you want to do; if you're not sure, ask on Slack!
 
-1. Complete the [Lookit tutorial] to get familiar with how the platform works and how to implement a study on it. _[About 10 hours]_
+1. Complete the [Lookit tutorial] to get familiar with how the platform works and how to implement a study on it.
 
-2. Figure out the details of how your study will work - how you want to lay things out on the screen, counterbalancing, practice trials, etc. (This step has, in our experience, taken longer than people expect with a study they feel is "almost ready to go.") _[1-2 weeks]_
+2. Figure out the details of how your study will work - how you want to lay things out on the screen, counterbalancing, practice trials, etc. (This step has, in our experience, taken longer than people expect with a study they feel is "almost ready to go.")
 
-3. Draft the parent-facing instructions, record any audio and video needed (e.g., verbal instructions, voiceover/questions, demos), collect stimuli images/video/audio. See advice [here in the docs](https://lookit.readthedocs.io/en/develop/researchers-prep-stimuli.html). __[1-2 weeks]_
+3. Draft the parent-facing instructions, record any audio and video needed (e.g., verbal instructions, voiceover/questions, demos), collect stimuli images/video/audio. See advice [here in the docs](https://lookit.readthedocs.io/en/develop/researchers-prep-stimuli.html).
 
-4. Set up your study on Lookit and get it working just how you want it to! You'll need to [set each of these fields](https://lookit.readthedocs.io/en/develop/researchers-set-study-fields.html) and write and test your study protocol. _[3-5 days]_
+4. Set up your study on Lookit and get it working just how you want it to! You'll need to [set each of these fields](https://lookit.readthedocs.io/en/develop/researchers-set-study-fields.html) and write and test your study protocol.
 
-5. Gather feedback on your study from other Lookit researchers and/or friends with kids: e.g., are the instructions clear? does the debriefing info make sense? Edit and iterate. _[1-2 weeks]_ We've started asking people to do this because otherwise it's possible for me to spend all my time correcting typos :) During this process you may also be exploring ways to advertise your study and recruit participants.
+5. Gather feedback on your study from other Lookit researchers and/or friends with kids: e.g., are the instructions clear? does the debriefing info make sense? Edit and iterate. During this process you may also be exploring ways to advertise your study and recruit participants.
 
-6. Submit your study for approval and start data collection! _[1-2 days to be approved, or to receive feedback about anything to revise]_
+6. Submit your study for approval. Once it's ready to go, start data collection!
 
 # Current status
 
 We have just opened the production server up for researchers to post their studies (pending approval) as of **June 29th 2020**!
-
-# What can I do with Lookit?
-
-For information about features and how it works to use Lookit as a researcher, please see [the docs](https://lookit.readthedocs.io/en/develop/). (More detailed introductory info coming soon!)
 
 # Documentation: 
 
