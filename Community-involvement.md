@@ -8,9 +8,9 @@ Currently Lookit is run by two people working at home during a pandemic. One of 
 
 We ask that everyone who goes through the tutorial:
 
-1. Work on improving a section that was confusing to you. Early on in the tutorial, you'll learn how to make a "PR" to the docs - you can suggest edits that will get incorporated for other folks right away!
+1. Help to answer questions from other researchers in the Slack workspace.
 
-2. Help to answer questions from OTHER researchers in the Slack workspace. A rough rule of thumb is to try to participate in helping with about two times as many questions as you posted, or at least two questions. You may want to set aside a few "shifts" to monitor for questions that you might be able to answer, and respond promptly during those times.
+2. Work on improving a section that was confusing to you. Early on in the tutorial, you'll learn how to make a "PR" to the docs - you can suggest edits that will get incorporated for other folks right away!
 
 ### 2. Provide peer feedback on studies
 
