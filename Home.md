@@ -1,6 +1,6 @@
 # I'm a researcher interested in using Lookit to run my own developmental studies! How do I get started?
 
-## Join the Slack workspace
+## Join the Slack workspace!
 
 Please [fill out this form](https://forms.gle/WVapAncBwRPR7pLX9) for an invite. 
 
