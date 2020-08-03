@@ -16,11 +16,11 @@ To use Lookit, your lab will need to review the Terms of Use and sign a one-time
 
 3. Edit your IRB protocol to include online testing, or submit a new protocol for your proposed online study.
 
-## Study setup steps (this can be done in parallel!)
+## Study setup steps (can be done in parallel)
 
 0. Review the [features](https://github.com/lookit/research-resources/wiki/Features) and/or explore the [documentation](https://lookit.readthedocs.io) to learn more Lookit and whether it will support what you want to do.
 
-1. Complete the [Lookit tutorial] to get familiar with how the platform works and how to implement a study on it.
+1. Complete the [Lookit tutorial](https://lookit.readthedocs.io/en/develop/tutorial.html) to get familiar with how the platform works and how to implement a study on it.
 
 2. Figure out the details of how your study will work - how you want to lay things out on the screen, counterbalancing, practice trials, etc. (This step has, in our experience, taken longer than people expect with a study they feel is "almost ready to go.")
 
