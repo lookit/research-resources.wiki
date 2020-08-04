@@ -1,12 +1,14 @@
 # I'm a researcher interested in using Lookit to run my own developmental studies! How do I get started?
 
-## Join the Slack workspace!
+There are four main things to consider, which can be completed in parallel:
+
+## 1. Join the Slack workspace!
 
 Please [fill out this form](https://forms.gle/WVapAncBwRPR7pLX9) for an invite. 
 
 Slack is our primary means of communication about new features, best practices, etc. It's also where you should go with any questions or technical support requests. There are a lot of participating researchers (over 300 at last count!) who may be able to help!
 
-## Legal/logistical steps
+## 2. Legal/logistical steps
 
 To use Lookit, your lab will need to review the Terms of Use and sign a one-time institutional agreement with MIT. Any studies you run will need to be approved by your own IRB, just like studies you run in person. For more detail, see the instructions [here](https://github.com/lookit/research-resources/wiki/IRB-and-legal-information)
 
@@ -16,13 +18,13 @@ To use Lookit, your lab will need to review the Terms of Use and sign a one-time
 
 3. Edit your IRB protocol to include online testing, or submit a new protocol for your proposed online study.
 
-## Familiarize yourself with the Lookit Working Groups
+## 3. Familiarize yourself with the Lookit Working Groups
 
 Although a Core Team at MIT provides a foundation for Lookit to function, a lot of great additional work is done by the community of researchers working together on Lookit to run studies. For example, one Working Group is focused on increasing our sample size and diversity, and another is focused on supporting new researchers as they learn how to use Lookit.
 
 Please review the [descriptions of the current working groups](https://github.com/lookit/research-resources/wiki/Community-involvement). (Survey to express interest in joining is coming soon!)
 
-## Study setup steps (can be done in parallel)
+## 4. Study setup steps
 
 0. Review the [features](https://github.com/lookit/research-resources/wiki/Features) and/or explore the [documentation](https://lookit.readthedocs.io) to learn more Lookit and whether it will support what you want to do.
 
