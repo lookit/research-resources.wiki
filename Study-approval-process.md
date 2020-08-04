@@ -6,13 +6,17 @@ Because Lookit is a shared platform with a shared reputation, it benefits all of
 
 To make sure all studies meet community standards, we require two forms of review before studies are posted: at least one other researcher outside your lab will provide peer feedback, and Lookit staff will review as well. While this may feel like an "extra step" compared with in-lab research, it's an opportunity to improve both the participant experience and the science - saving you time later. 
 
-If you are currently preparing a study on the staging server, before Lookit's "official" launch, you can still go ahead and do these steps so you're completely ready!
+# If you don't have IRB approval or an access agreement yet
+
+You can still go ahead with steps 1 and 2 below so you're ready to go as soon as possible!
 
 # How it works
 
 1. You get your study working smoothly, the way you want it to, and make any revisions from within-lab feedback.
 
-2. Peer review: You post a preview link for your study on the Lookit Slack and gather some feedback from researchers _outside your group_. This is like showing your study at lab meeting - to a bunch of fresh eyes. They're looking for things like:
+2. Peer review: You post a preview link for your study on the Lookit Slack and gather some feedback from researchers _outside your group_. This is like showing your study at lab meeting - to a bunch of fresh eyes. 
+
+Peer reviewers will look for and comment on things like:
 
 - Typos
 - Overall flow of the study - are there any abrupt transitions? do they feel like they know what to expect?
@@ -27,4 +31,8 @@ With this feedback you can revise and improve your study, often the instructions
 
 3. Lookit review and approval
 
-When your study is ready and you've responded to the peer feedback, you can submit your study for Lookit approval so it can go live. At this point, Lookit staff will also review to make sure it runs smoothly, that there are no security issues introduced by any custom code you're using, etc. (The hope is that at this point, we can do a quick review and approval, and are not solely responsible for proofreading your study ;) ) Lookit approval typically takes 1-2 business days.
+When your study is ready and you've responded to the peer feedback, you can submit your study for Lookit approval so it can go live. You will be prompted to note any non-standard elements that require specific approval per the Terms of Use (e.g., integration of additional about participants from another source) as well as what changes you made based on peer feedback. 
+
+At this point, Lookit staff will review your study, focusing primarily on the participant experience. This is also when any custom code you're using will be reviewed for security or functionality issues. 
+
+Initial internal review can generally be completed within a week. Revisions may be requested before the study can be approved to run. To minimize the number of rounds of review needed, researchers are strongly encouraged to polish their studies as much as possible before submitting - please don't use us as a proofreading service!
