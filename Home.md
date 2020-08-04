@@ -16,6 +16,12 @@ To use Lookit, your lab will need to review the Terms of Use and sign a one-time
 
 3. Edit your IRB protocol to include online testing, or submit a new protocol for your proposed online study.
 
+## Familiarize yourself with the Lookit Working Groups
+
+Although a Core Team at MIT provides a foundation for Lookit to function, a lot of great additional work is done by the community of researchers working together on Lookit to run studies. For example, one Working Group is focused on increasing our sample size and diversity, and another is focused on supporting new researchers as they learn how to use Lookit.
+
+Please review the [descriptions of the current working groups](https://github.com/lookit/research-resources/wiki/Community-involvement). (Survey to express interest in joining is coming soon!)
+
 ## Study setup steps (can be done in parallel)
 
 0. Review the [features](https://github.com/lookit/research-resources/wiki/Features) and/or explore the [documentation](https://lookit.readthedocs.io) to learn more Lookit and whether it will support what you want to do.
