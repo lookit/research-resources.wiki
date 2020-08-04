@@ -16,23 +16,23 @@ You can still go ahead with steps 1 and 2 below so you're ready to go as soon as
 
 2. Peer review: You post a preview link for your study on the Lookit Slack and gather some feedback from researchers _outside your group_. This is like showing your study at lab meeting - to a bunch of fresh eyes. 
 
-Peer reviewers will look for and comment on things like:
+   Peer reviewers will look for and comment on things like:
 
-- Typos
-- Overall flow of the study - are there any abrupt transitions? do they feel like they know what to expect?
-- Places where your instructions are confusing, overwhelming, condescending, etc.
-- Cases where your stimuli or prompts might be unintentionally confusing, upsetting, or unnecessarily non-inclusive (e.g., you've assumed that each child has a mother and father at home, that a child who's experienced the birth of a sibling still has that sibling, etc.)
-- Whether your study description accurately reflects their experience
-- Experimental design issues that happen to occur to them
+   - Typos
+   - Overall flow of the study - are there any abrupt transitions? do they feel like they know what to expect?
+   - Places where your instructions are confusing, overwhelming, condescending, etc.
+   - Cases where your stimuli or prompts might be unintentionally confusing, upsetting, or unnecessarily non-inclusive (e.g., you've assumed that each child has a mother and father at home, that a child who's experienced the birth of a sibling still has that sibling, etc.)
+   - Whether your study description accurately reflects their experience
+   - Experimental design issues that happen to occur to them
 
-With this feedback you can revise and improve your study, often the instructions and parent-facing text in particular. 
+   With this feedback you can revise and improve your study, often the instructions and parent-facing text in particular. 
 
-**You should also expect to return the favor and review other labs' studies**, as part of participating in the platform.
+   **You should also expect to return the favor and review other labs' studies**, as part of participating in the platform.
 
 3. Lookit review and approval
 
-When your study is ready and you've responded to the peer feedback, you can submit your study for Lookit approval so it can go live. You will be prompted to note any non-standard elements that require specific approval per the Terms of Use (e.g., integration of additional about participants from another source) as well as what changes you made based on peer feedback. 
+   When your study is ready and you've responded to the peer feedback, you can submit your study for Lookit approval so it can go live. You will be prompted to note any non-standard elements that require specific approval per the Terms of Use (e.g., integration of additional about participants from another source) as well as what changes you made based on peer feedback. 
 
-At this point, Lookit staff will review your study, focusing primarily on the participant experience. This is also when any custom code you're using will be reviewed for security or functionality issues. 
+   At this point, Lookit staff will review your study, focusing primarily on the participant experience. This is also when any custom code you're using will be reviewed for security or functionality issues. 
 
-Initial internal review can generally be completed within a week. Revisions may be requested before the study can be approved to run. To minimize the number of rounds of review needed, researchers are strongly encouraged to polish their studies as much as possible before submitting - please don't use us as a proofreading service!
+   Initial internal review can generally be completed within a week. Revisions may be requested before the study can be approved to run. To minimize the number of rounds of review needed, researchers are strongly encouraged to polish their studies as much as possible before submitting - please don't use us as a proofreading service!
