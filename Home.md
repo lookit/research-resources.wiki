@@ -1,16 +1,16 @@
 # I'm a researcher interested in using Lookit to run my own developmental studies! How do I get started?
 
-There are four main things to consider, which can be completed in parallel:
+There are four main things to consider, which can be completed in parallel.
 
 ## 1. Join the Slack workspace!
 
 Please [fill out this form](https://forms.gle/WVapAncBwRPR7pLX9) for an invite. 
 
-Slack is our primary means of communication about new features, best practices, etc. It's also where you should go with any questions or technical support requests. There are a lot of participating researchers (over 300 at last count!) who may be able to help!
+Slack is our primary means of communication about new features, best practices, etc. It's also where you should go with any questions or technical support requests. There are a lot of participating researchers (over 350 at last count!) who may be able to help!
 
 ## 2. Legal/logistical steps
 
-To use Lookit, your lab will need to review the Terms of Use and sign a one-time institutional agreement with MIT. Any studies you run will need to be approved by your own IRB, just like studies you run in person. For more detail, see the instructions [here](https://github.com/lookit/research-resources/wiki/IRB-and-legal-information).
+You can go ahead and create an account on Lookit to start preparing your studies right away, but to actually run studies on Lookit, your lab will need to review the Terms of Use and sign a one-time institutional agreement with MIT. Any studies you run will need to be approved by your own IRB, just like studies you run in person. For more detail, see the instructions [here](https://github.com/lookit/research-resources/wiki/IRB-and-legal-information). Note that you only need **one agreement** per PI (not separate agreements for each student).
 
 1. Review the Terms of Use and complete a short quiz.
 
