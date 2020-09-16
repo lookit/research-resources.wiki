@@ -41,3 +41,5 @@ Please review the [descriptions of the current working groups](https://github.co
 6. Submit your study for [internal review](https://github.com/lookit/research-resources/wiki/Study-approval-process). This process, like peer review at a journal, can take a bit of time to complete, and you might need to go through more than one revise-and-resubmit to get approval to run your study. To minimize the chances of repeated revise-and-resubmits, researchers are strongly encouraged to spend time polishing their studies as much as possible before submitting, including asking others to go through the study and provide feedback.
 
 7. Once your study has successfully passed internal review, start data collection!
+
+8. Put a link to Lookit on a parent-facing part of your lab or personal researcher website. This might include something like this: "Did you know that you can participate in our research from the comfort of your own home? [Click here to check out Lookit, an online platform for developmental research.](https://lookit.mit.edu) Families can participate in our studies on their home computers, any time they want!"
