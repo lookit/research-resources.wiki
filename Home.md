@@ -24,7 +24,16 @@ Although a Core Team at MIT provides a foundation for Lookit to function, a lot 
 
 Please review the [descriptions of the current working groups](https://github.com/lookit/research-resources/wiki/Community-involvement). (Survey to express interest in joining is coming soon!)
 
-## 4. Study setup steps
+## 4. Create a lab on Lookit
+
+At any point you can go to https://lookit.mit.edu/exp/labs to create your own "lab" on Lookit. You start out as part of a "Sandbox" lab where you can start developing studies, but to actually submit a study to run on Lookit it'll need to be associated with a real lab that's approved to test. 
+
+After creating your lab, you can go ahead and put studies in it and use it to manage access to your group's studies. However, you won't be able to submit these studies to run on Lookit until the lab is approved to test. This happens once 
+
+(a) you have a signed institutional agreement for the lab PI, and
+(b) someone in the group  has taken the terms of use quiz
+
+## 5. Study setup steps
 
 0. Review the [features](https://github.com/lookit/research-resources/wiki/Features) and/or explore the [documentation](https://lookit.readthedocs.io) to learn more Lookit and whether it will support what you want to do.
 
