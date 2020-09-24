@@ -12,11 +12,11 @@ You can still go ahead with steps 1 and 2 below so you're ready to go as soon as
 
 # How it works
 
-1. You get your study working smoothly, the way you want it to, and make any revisions from within-lab feedback. Confirm that your study is ready for review by working through the [self-review checklist](https://github.com/lookit/research-resources/wiki/Study-review-checklists). 
+1. You get your study working smoothly, the way you want it to, and make any revisions from within-lab feedback. Confirm that your study is ready for review by working through the [self-review checklist](https://github.com/lookit/research-resources/wiki/Study-review-checklists:-self-review). 
 
 2. Peer review: You post a preview link for your study on the Lookit Slack and gather some feedback from researchers _outside your group_. This is like showing your study at lab meeting - to a bunch of fresh eyes. 
 
-   Peer reviewers can reference the [peer review checklist](https://github.com/lookit/research-resources/wiki/Study-review-checklists#peer-review-checklist) and will be looking for things like:
+   Peer reviewers can reference the [peer review checklist](https://github.com/lookit/research-resources/wiki/Study-review-checklists:-peer-review) and will be looking for things like:
 
    - Typos
    - Overall flow of the study - are there any abrupt transitions? do they feel like they know what to expect?
